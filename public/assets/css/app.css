@@ -14,3 +14,23 @@
 .toast-container {
     z-index: 1090;
 }
+
+.btn-brand {
+    --bs-btn-color: #fff;
+    --bs-btn-bg: var(--brand-color);
+    --bs-btn-border-color: var(--brand-color);
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: #741818;
+    --bs-btn-hover-border-color: #741818;
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-bg: #651515;
+    --bs-btn-active-border-color: #651515;
+    --bs-btn-disabled-color: #fff;
+    --bs-btn-disabled-bg: var(--brand-color);
+    --bs-btn-disabled-border-color: var(--brand-color);
+}
+
+/* Badge keahlian di tabel pegawai diberi jarak agar tidak menempel saat terbungkus ke baris baru. */
+.keahlian-badges .badge {
+    margin: 0 0.25rem 0.25rem 0;
+}

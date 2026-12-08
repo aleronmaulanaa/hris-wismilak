@@ -27,4 +27,12 @@ class Departemen extends Model
     {
         return $query->where('active', self::STATUS_ACTIVE);
     }
+
+    /**
+     * Memuat hanya jabatan aktif, untuk dropdown jabatan yang dikelompokkan per departemen.
+     */
+    public function scopeWithActiveJabatan(Builder $query): Builder
+    {
+        return $query->with(['jabatan' => fn (HasMany $jabatan) => $jabatan->active()->orderBy('name')]);
+    }
 }
