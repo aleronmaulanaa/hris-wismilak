@@ -21,6 +21,13 @@ class Jabatan extends Model
 
     public const LEVEL_STAFF = 3;
 
+    // Label legenda warna node org chart.
+    public const LEVEL_LABELS = [
+        self::LEVEL_MANAGER => 'Manager',
+        self::LEVEL_SUPERVISOR => 'Supervisor',
+        self::LEVEL_STAFF => 'Staff',
+    ];
+
     public const SUPERVISOR_PREFIX = 'Supervisor';
 
     protected $table = 'jabatan';

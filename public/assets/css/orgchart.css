@@ -1,0 +1,83 @@
+/* Gaya halaman Struktur Organisasi (plugin OrgChart). */
+:root {
+    --org-level-1: #8b1d1d;
+    --org-level-2: #0d6efd;
+    --org-level-3: #198754;
+}
+
+/* Area diagram dibatasi tingginya; diagram bisa digeser (pan) dan di-zoom di dalamnya. */
+#orgchart-container {
+    position: relative;
+    height: 640px;
+    overflow: auto;
+    text-align: center;
+    border: 1px solid var(--bs-border-color);
+    border-radius: var(--bs-border-radius);
+    background-color: var(--bs-body-bg);
+}
+
+#orgchart-container .orgchart {
+    background-image: none;
+}
+
+#orgchart-container .orgchart .node {
+    width: 190px;
+}
+
+.org-node {
+    overflow: hidden;
+    border: 2px solid var(--org-color);
+    border-radius: 0.5rem;
+    background-color: #fff;
+    text-align: left;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+}
+
+.org-node-name {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #fff;
+    background-color: var(--org-color);
+}
+
+.org-node-title,
+.org-node-dept {
+    padding: 0 0.5rem;
+    font-size: 0.75rem;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.org-node-title {
+    padding-top: 0.25rem;
+}
+
+.org-node-dept {
+    padding-bottom: 0.25rem;
+    color: var(--bs-secondary-color);
+}
+
+/* Warna per level jabatan (asumsi A2): dipakai node dan legenda. */
+.org-level-1 {
+    --org-color: var(--org-level-1);
+}
+
+.org-level-2 {
+    --org-color: var(--org-level-2);
+}
+
+.org-level-3 {
+    --org-color: var(--org-level-3);
+}
+
+.legend-swatch {
+    display: inline-block;
+    width: 0.85rem;
+    height: 0.85rem;
+    margin-right: 0.35rem;
+    vertical-align: -0.1rem;
+    border-radius: 0.2rem;
+    background-color: var(--org-color);
+}

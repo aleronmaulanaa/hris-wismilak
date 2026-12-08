@@ -40,3 +40,7 @@
     position: relative;
     height: 320px;
 }
+
+.text-brand {
+    color: var(--brand-color);
+}

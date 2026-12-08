@@ -1,5 +1,7 @@
 <?php
 
+use App\Http\Controllers\AuthController;
+use App\Http\Controllers\OrgChartController;
 use App\Http\Controllers\PegawaiController;
 use App\Http\Controllers\StatistikController;
 use Illuminate\Support\Facades\Route;
@@ -21,4 +23,17 @@ Route::middleware('auth')->group(function () {
     Route::post('/pegawai', [PegawaiController::class, 'store'])->name('pegawai.store');
     Route::put('/pegawai/{pegawai}', [PegawaiController::class, 'update'])->name('pegawai.update');
     Route::delete('/pegawai/{pegawai}', [PegawaiController::class, 'destroy'])->name('pegawai.destroy');
+});
+
+Route::middleware('guest')->group(function () {
+    Route::get('/login', [AuthController::class, 'showLoginForm'])->name('login');
+    Route::post('/login', [AuthController::class, 'login'])->name('login.attempt');
+});
+
+Route::post('/logout', [AuthController::class, 'logout'])->middleware('auth')->name('logout');
+
+// Struktur organisasi hanya untuk Manager (BR-04): dicek di server lewat middleware, bukan hanya disembunyikan di navbar.
+Route::middleware(['auth', 'manager'])->group(function () {
+    Route::get('/struktur-organisasi', [OrgChartController::class, 'index'])->name('struktur-organisasi.index');
+    Route::get('/struktur-organisasi/data', [OrgChartController::class, 'data'])->name('struktur-organisasi.data');
 });

@@ -126,6 +126,11 @@ class Pegawai extends Model
         return array_map('intval', explode(self::KEAHLIAN_SEPARATOR, $this->keahlian));
     }
 
+    public function isActive(): bool
+    {
+        return (int) $this->active === self::STATUS_ACTIVE;
+    }
+
     public function genderLabel(): string
     {
         return self::GENDER_LABELS[$this->gender] ?? $this->gender;
