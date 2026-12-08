@@ -27,7 +27,7 @@
             </div>
 
             <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
-                <p class="small text-body-secondary mb-0">Gulir untuk melihat seluruh diagram; gunakan tombol untuk memperbesar atau memperkecil.</p>
+                <p class="small text-body-secondary mb-0">Gulir untuk melihat seluruh diagram; zoom dengan tombol, pinch trackpad, atau Ctrl + scroll.</p>
 
                 <div class="d-flex align-items-center gap-2">
                     <span class="small text-body-secondary" id="zoom-value" aria-live="polite">100%</span>

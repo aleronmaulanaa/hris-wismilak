@@ -17,13 +17,13 @@
 }
 
 /*
- * Zoom dari tombol memakai transform: scale. Titik asal di kiri atas agar bagian yang
+ * Zoom (tombol & gestur) memakai transform: scale. Titik asal di kiri atas agar bagian yang
  * membesar melebar ke kanan & bawah, area yang masih bisa dijangkau scroll kontainer.
+ * Tanpa transition: posisi diagram harus langsung final agar zoom berpusat di kursor tidak meleset.
  */
 #orgchart-container .orgchart {
     background-image: none;
     transform-origin: 0 0;
-    transition: transform 0.15s ease-out;
 }
 
 #orgchart-container .orgchart .node {
