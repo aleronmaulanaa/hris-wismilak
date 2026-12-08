@@ -3,7 +3,7 @@
 
 {{-- Form tambah/ubah pegawai. Satu form dipakai untuk keduanya; mode diatur oleh pegawai.js. --}}
 <div class="modal fade" id="pegawai-modal" tabindex="-1" aria-labelledby="pegawai-modal-title" aria-hidden="true">
-    <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable modal-fullscreen-sm-down">
         <form class="modal-content" id="pegawai-form" novalidate>
             <div class="modal-header">
                 <h2 class="modal-title fs-5" id="pegawai-modal-title">Tambah Pegawai</h2>

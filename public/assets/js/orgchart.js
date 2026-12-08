@@ -159,11 +159,14 @@
             .done(function (response) {
                 renderSummary(response.data);
                 renderChart($container, response.data);
+                App.hideLoading($container);
                 // Kontrol zoom baru dipasang setelah elemen .orgchart ada di halaman.
                 bindZoomControls($container[0]);
                 updateZoomControls();
             })
             .fail(function () {
+                $('#orgchart-summary').text('-');
+                App.showLoadingError($container, LOAD_ERROR_MESSAGE);
                 App.showToast(LOAD_ERROR_MESSAGE, 'error');
             });
     }

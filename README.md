@@ -15,16 +15,48 @@ Aplikasi web internal untuk mengelola data induk pegawai, memantau komposisi peg
 
 ## Instalasi
 
-```bash
-git clone https://github.com/aleronmaulanaa/hris-wismilak.git hris-wismilak && cd hris-wismilak
-composer install
-cp .env.example .env        # sesuaikan DB_USERNAME & DB_PASSWORD
-php artisan key:generate
-# buat database MySQL `hris_wismilak`, lalu isi DB_* di .env
-php artisan migrate --seed
-php artisan db:seed --class=DemoUserSeeder   # akun uji non-Manager
-php artisan serve                            # buka http://127.0.0.1:8000
-```
+1. **Clone repository dan pasang dependency PHP.**
+
+   ```bash
+   git clone https://github.com/aleronmaulanaa/hris-wismilak.git hris-wismilak && cd hris-wismilak
+   composer install
+   ```
+
+2. **Buat database kosong** bernama `hris_wismilak` (ganti `root` dengan user MySQL Anda):
+
+   ```bash
+   mysql -u root -p -e "CREATE DATABASE hris_wismilak CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;"
+   ```
+
+3. **Salin file environment**, lalu buka `.env` dan isi `DB_USERNAME` serta `DB_PASSWORD` sesuai akun MySQL masing-masing. `DB_DATABASE` sudah berisi `hris_wismilak`.
+
+   ```bash
+   cp .env.example .env
+   ```
+
+4. **Buat application key.**
+
+   ```bash
+   php artisan key:generate
+   ```
+
+5. **Buat tabel dan isi data soal.**
+
+   ```bash
+   php artisan migrate --seed
+   ```
+
+6. **Tambahkan akun uji non-Manager** (`Dani`, untuk menguji penolakan 403).
+
+   ```bash
+   php artisan db:seed --class=DemoUserSeeder
+   ```
+
+7. **Jalankan aplikasi**, lalu buka http://127.0.0.1:8000.
+
+   ```bash
+   php artisan serve
+   ```
 
 Library frontend sudah tersedia di `public/assets/vendor`, jadi `npm install` tidak diperlukan untuk menjalankan aplikasi. Untuk memperbarui library: `npm install && npm run copy-vendor`.
 

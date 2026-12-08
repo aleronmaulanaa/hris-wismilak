@@ -10,7 +10,7 @@
     @stack('styles')
     <link rel="stylesheet" href="{{ asset_v('assets/css/app.css') }}">
 </head>
-<body class="bg-body-tertiary">
+<body>
     <nav class="navbar navbar-expand-lg navbar-dark bg-brand shadow-sm">
         <div class="container">
             <a class="navbar-brand fw-semibold" href="{{ route('pegawai.index') }}">HRIS Wismilak</a>
@@ -36,7 +36,7 @@
                         <li class="nav-item">
                             <span class="navbar-text me-lg-3">{{ auth()->user()->username }}</span>
                         </li>
-                        <li class="nav-item">
+                        <li class="nav-item navbar-logout">
                             <form method="POST" action="{{ route('logout') }}">
                                 @csrf
                                 <button type="submit" class="btn btn-sm btn-outline-light">Logout</button>

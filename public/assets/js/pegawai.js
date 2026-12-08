@@ -13,8 +13,8 @@
     const HTTP_UNPROCESSABLE = 422;
 
     const GENDER_BADGE_CLASSES = {
-        P: 'bg-primary-subtle text-primary-emphasis',
-        W: 'bg-danger-subtle text-danger-emphasis',
+        P: 'badge-gender-p',
+        W: 'badge-gender-w',
     };
 
     const REQUEST_ERROR_MESSAGES = {
@@ -24,15 +24,25 @@
 
     const DEFAULT_ERROR_MESSAGE = 'Terjadi kesalahan pada server. Silakan coba lagi.';
 
+    // Pesan kosong berupa HTML statis (bukan data pengguna), jadi aman disisipkan DataTables.
     const TABLE_LANGUAGE = {
         search: 'Cari:',
         lengthMenu: 'Tampilkan _MENU_ data',
         info: 'Menampilkan _START_-_END_ dari _TOTAL_ pegawai',
         infoEmpty: 'Tidak ada data',
         infoFiltered: '(disaring dari _MAX_ pegawai)',
-        zeroRecords: 'Pegawai tidak ditemukan',
-        emptyTable: 'Belum ada pegawai aktif',
+        zeroRecords: '<div class="empty-state"><span class="empty-state-title">Pegawai tidak ditemukan</span>'
+            + 'Coba ubah kata kunci pencarian atau pilih filter departemen/gender lain.</div>',
+        emptyTable: '<div class="empty-state"><span class="empty-state-title">Belum ada pegawai</span>'
+            + 'Tidak ada pegawai aktif untuk ditampilkan. Jika filter dipilih, coba ubah departemen/gender.</div>',
         loadingRecords: 'Memuat data...',
+        processing: 'Memuat data...',
+    };
+
+    const LOADING_LABELS = {
+        save: 'Menyimpan...',
+        delete: 'Menghapus...',
+        edit: 'Memuat...',
     };
 
     const $page = $('#pegawai-page');
@@ -81,7 +91,7 @@
 
     function renderActions(id) {
         return `<div class="btn-group btn-group-sm">
-            <button type="button" class="btn btn-outline-primary btn-edit" data-id="${id}">Edit</button>
+            <button type="button" class="btn btn-outline-brand btn-edit" data-id="${id}">Edit</button>
             <button type="button" class="btn btn-outline-danger btn-delete" data-id="${id}">Hapus</button>
         </div>`;
     }
@@ -111,12 +121,14 @@
                 { data: 'gender', render: renderGender },
                 { data: 'jabatan', render: DataTable.render.text() },
                 { data: 'departemen', render: DataTable.render.text() },
-                { data: 'address', render: DataTable.render.text() },
+                // Alamat disembunyikan di layar kecil (kelas col-optional di app.css) agar tabel tetap ringkas.
+                { data: 'address', className: 'col-optional', render: DataTable.render.text() },
                 { data: 'keahlian', render: renderKeahlian },
                 { data: 'id', orderable: false, searchable: false, className: 'text-end', visible: canManage, render: renderActions },
             ],
             // Urutan bawaan mengikuti data dari server (id pegawai).
             order: [],
+            processing: true,
             language: TABLE_LANGUAGE,
             drawCallback: function () {
                 numberRows(this.api());
@@ -190,7 +202,7 @@
     }
 
     function setSaving(isSaving) {
-        $('#btn-save-pegawai').prop('disabled', isSaving).text(isSaving ? 'Menyimpan...' : 'Simpan');
+        App.setButtonLoading($('#btn-save-pegawai'), isSaving, LOADING_LABELS.save);
     }
 
     function openCreateModal() {
@@ -200,7 +212,10 @@
         formModal().show();
     }
 
-    function openEditModal(id) {
+    function openEditModal($button) {
+        const id = $button.data('id');
+
+        App.setButtonLoading($button, true, LOADING_LABELS.edit);
         $.get(urlFor(urls.show, id))
             .done(function (response) {
                 editingId = id;
@@ -209,7 +224,10 @@
                 $('#pegawai-modal-title').text('Ubah Pegawai');
                 formModal().show();
             })
-            .fail(showRequestError);
+            .fail(showRequestError)
+            .always(function () {
+                App.setButtonLoading($button, false);
+            });
     }
 
     function handleSaveError(xhr) {
@@ -253,13 +271,19 @@
     }
 
     function deletePegawai() {
+        const $button = $(this);
+
+        App.setButtonLoading($button, true, LOADING_LABELS.delete);
         $.ajax({ url: urlFor(urls.destroy, deletingId), method: 'DELETE' })
             .done(function (response) {
                 deleteModal().hide();
                 reloadTable();
                 App.showToast(response.message, 'success');
             })
-            .fail(showRequestError);
+            .fail(showRequestError)
+            .always(function () {
+                App.setButtonLoading($button, false);
+            });
     }
 
     function bindFilterEvents() {
@@ -277,7 +301,7 @@
         // Tombol di dalam tabel dibuat ulang setiap reload, jadi event didelegasikan ke tabel.
         $('#pegawai-table')
             .on('click', '.btn-edit', function () {
-                openEditModal($(this).data('id'));
+                openEditModal($(this));
             })
             .on('click', '.btn-delete', function () {
                 const row = table.row($(this).closest('tr')).data();

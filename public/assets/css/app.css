@@ -1,38 +1,244 @@
 /* Gaya umum aplikasi; gaya per halaman ditambahkan di file terpisah bila diperlukan. */
+
+/*
+ * Palet resmi Wismilak (dari variabel CSS wismilak.com). Emas hanya untuk aksen (garis, border,
+ * ikon), tidak untuk teks di atas latar terang karena kontrasnya di bawah WCAG AA.
+ */
 :root {
-    --brand-color: #8b1d1d;
+    --brand-primary: #1a4d2e;
+    --brand-primary-rgb: 26, 77, 46;
+    --brand-secondary: #306846;
+    --brand-secondary-rgb: 48, 104, 70;
+    --brand-accent: #c4a901;
+    --brand-accent-soft: rgba(196, 169, 1, 0.3);
+    --surface: #faf9f6;
+    --surface-soft: #faf3e3;
+    --text-main: #343434;
+
+    /* Durasi animasi dibuat variabel agar bisa dimatikan sekaligus untuk prefers-reduced-motion. */
+    --motion-fast: 150ms;
+    --motion-base: 200ms;
+    --motion-slow: 250ms;
+
+    /* Override Bootstrap agar komponen bawaan memakai hijau Wismilak, bukan biru. */
+    --bs-primary: var(--brand-primary);
+    --bs-primary-rgb: var(--brand-primary-rgb);
+    --bs-primary-text-emphasis: var(--brand-primary);
+    --bs-primary-bg-subtle: #e3eee7;
+    --bs-primary-border-subtle: #b5cfbf;
+    --bs-body-color: var(--text-main);
+    --bs-body-color-rgb: 52, 52, 52;
+    --bs-emphasis-color: #1f1f1f;
+    --bs-secondary-color: rgba(52, 52, 52, 0.8);
+    --bs-link-color: var(--brand-secondary);
+    --bs-link-color-rgb: var(--brand-secondary-rgb);
+    --bs-link-hover-color: var(--brand-primary);
+    --bs-link-hover-color-rgb: var(--brand-primary-rgb);
+    --bs-focus-ring-color: rgba(var(--brand-secondary-rgb), 0.25);
+
+    /* Warna baris terpilih & indikator proses DataTables (format "r, g, b"). */
+    --dt_background-selected: var(--brand-secondary-rgb);
+}
+
+body {
+    background-color: var(--surface);
 }
 
 .bg-brand {
-    background-color: var(--brand-color);
+    background-color: var(--brand-primary);
+}
+
+.text-brand {
+    color: var(--brand-primary);
+}
+
+.text-bg-brand {
+    color: #fff;
+    background-color: var(--brand-secondary);
+}
+
+/* Navbar */
+.navbar {
+    --bs-navbar-color: rgba(255, 255, 255, 0.85);
+    --bs-navbar-hover-color: #fff;
+    --bs-navbar-active-color: #fff;
+    border-bottom: 3px solid var(--brand-accent);
+}
+
+.navbar .nav-link {
+    position: relative;
+    transition: color var(--motion-fast) ease-in-out;
 }
 
 .navbar .nav-link.active {
     font-weight: 600;
 }
 
-.toast-container {
-    z-index: 1090;
+/* Garis bawah emas sebagai penanda menu aktif. */
+.navbar .nav-link.active::after {
+    content: "";
+    position: absolute;
+    right: var(--bs-navbar-nav-link-padding-x);
+    bottom: 0;
+    left: var(--bs-navbar-nav-link-padding-x);
+    height: 2px;
+    background-color: var(--brand-accent);
 }
 
+/* Di layar kecil menu bertumpuk vertikal; garis aktif dipindah ke sisi kiri agar tetap jelas. */
+@media (max-width: 991.98px) {
+    .navbar-collapse {
+        margin-top: 0.5rem;
+        padding-top: 0.5rem;
+        border-top: 1px solid rgba(255, 255, 255, 0.15);
+    }
+
+    .navbar .nav-link.active {
+        padding-left: 0.75rem;
+    }
+
+    .navbar .nav-link.active::after {
+        top: 0.5rem;
+        right: auto;
+        bottom: 0.5rem;
+        left: 0;
+        width: 3px;
+        height: auto;
+    }
+
+    .navbar .navbar-logout {
+        margin-top: 0.5rem;
+        margin-bottom: 0.5rem;
+    }
+}
+
+/* Tombol */
 .btn-brand {
     --bs-btn-color: #fff;
-    --bs-btn-bg: var(--brand-color);
-    --bs-btn-border-color: var(--brand-color);
+    --bs-btn-bg: var(--brand-secondary);
+    --bs-btn-border-color: var(--brand-secondary);
     --bs-btn-hover-color: #fff;
-    --bs-btn-hover-bg: #741818;
-    --bs-btn-hover-border-color: #741818;
+    --bs-btn-hover-bg: var(--brand-primary);
+    --bs-btn-hover-border-color: var(--brand-primary);
+    --bs-btn-focus-shadow-rgb: var(--brand-secondary-rgb);
     --bs-btn-active-color: #fff;
-    --bs-btn-active-bg: #651515;
-    --bs-btn-active-border-color: #651515;
+    --bs-btn-active-bg: var(--brand-primary);
+    --bs-btn-active-border-color: var(--brand-primary);
     --bs-btn-disabled-color: #fff;
-    --bs-btn-disabled-bg: var(--brand-color);
-    --bs-btn-disabled-border-color: var(--brand-color);
+    --bs-btn-disabled-bg: var(--brand-secondary);
+    --bs-btn-disabled-border-color: var(--brand-secondary);
+}
+
+.btn-outline-brand {
+    --bs-btn-color: var(--brand-secondary);
+    --bs-btn-border-color: var(--brand-secondary);
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: var(--brand-secondary);
+    --bs-btn-hover-border-color: var(--brand-secondary);
+    --bs-btn-focus-shadow-rgb: var(--brand-secondary-rgb);
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-bg: var(--brand-primary);
+    --bs-btn-active-border-color: var(--brand-primary);
+    --bs-btn-disabled-color: var(--brand-secondary);
+    --bs-btn-disabled-border-color: var(--brand-secondary);
+}
+
+.btn {
+    transition: color var(--motion-fast) ease-in-out, background-color var(--motion-fast) ease-in-out,
+        border-color var(--motion-fast) ease-in-out, box-shadow var(--motion-fast) ease-in-out;
+}
+
+/* Spinner di dalam tombol yang sedang memproses (lihat App.setButtonLoading di app.js). */
+.btn .spinner-border {
+    margin-right: 0.4rem;
+}
+
+/* Form: fokus, checkbox & radio memakai hijau Wismilak (nilai Bootstrap ini ditulis langsung, bukan variabel). */
+.form-control:focus,
+.form-select:focus,
+.form-check-input:focus {
+    border-color: var(--brand-secondary);
+    box-shadow: 0 0 0 0.25rem rgba(var(--brand-secondary-rgb), 0.25);
+}
+
+.form-check-input:checked {
+    background-color: var(--brand-secondary);
+    border-color: var(--brand-secondary);
+}
+
+/* Pagination DataTables memakai komponen pagination Bootstrap. */
+.pagination {
+    --bs-pagination-color: var(--brand-secondary);
+    --bs-pagination-hover-color: var(--brand-primary);
+    --bs-pagination-focus-color: var(--brand-primary);
+    --bs-pagination-focus-box-shadow: 0 0 0 0.25rem rgba(var(--brand-secondary-rgb), 0.25);
+    --bs-pagination-active-bg: var(--brand-secondary);
+    --bs-pagination-active-border-color: var(--brand-secondary);
+}
+
+/* Kartu */
+.card {
+    transition: box-shadow var(--motion-base) ease-in-out, transform var(--motion-base) ease-in-out;
+}
+
+.card-hover:hover {
+    box-shadow: 0 0.5rem 1rem rgba(var(--brand-primary-rgb), 0.12) !important;
+    transform: translateY(-2px);
+}
+
+/* Aksen emas di sisi kiri kartu KPI. */
+.kpi-card {
+    border-left: 4px solid var(--brand-accent) !important;
+}
+
+/* Tabel */
+.table {
+    --bs-table-hover-bg: var(--surface-soft);
+}
+
+.table > tbody > tr > * {
+    transition: background-color var(--motion-fast) ease-in-out, box-shadow var(--motion-fast) ease-in-out;
 }
 
 /* Badge keahlian di tabel pegawai diberi jarak agar tidak menempel saat terbungkus ke baris baru. */
 .keahlian-badges .badge {
     margin: 0 0.25rem 0.25rem 0;
+}
+
+.badge-gender-p {
+    color: var(--brand-primary);
+    background-color: var(--bs-primary-bg-subtle);
+}
+
+.badge-gender-w {
+    color: var(--text-main);
+    background-color: var(--surface-soft);
+    border: 1px solid var(--brand-accent);
+}
+
+/* Pesan saat data kosong atau hasil filter/pencarian tidak ditemukan. */
+.empty-state {
+    padding: 1.5rem 0.5rem;
+    color: var(--bs-secondary-color);
+    text-align: center;
+    white-space: normal;
+}
+
+.empty-state-title {
+    display: block;
+    margin-bottom: 0.25rem;
+    font-weight: 600;
+    color: var(--text-main);
+}
+
+/* Indikator proses DataTables. */
+div.dt-container div.dt-processing {
+    padding: 0.75rem;
+    color: var(--text-main);
+    background-color: #fff;
+    border: 1px solid var(--brand-accent-soft);
+    border-radius: var(--bs-border-radius);
+    box-shadow: 0 0.25rem 0.75rem rgba(0, 0, 0, 0.08);
 }
 
 /* Tinggi tetap agar grafik Chart.js (maintainAspectRatio: false) tidak melebar tak terbatas. */
@@ -41,6 +247,101 @@
     height: 320px;
 }
 
-.text-brand {
-    color: var(--brand-color);
+/* Lapisan "memuat" di atas area grafik; disembunyikan JS setelah grafik selesai digambar. */
+.loading-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    align-items: center;
+    justify-content: center;
+    color: var(--bs-secondary-color);
+    background-color: #fff;
+    transition: opacity var(--motion-slow) ease-in-out;
+}
+
+.loading-overlay.is-hidden {
+    opacity: 0;
+    pointer-events: none;
+}
+
+.spinner-border.text-brand {
+    color: var(--brand-secondary);
+}
+
+/* Toast */
+.toast-container {
+    z-index: 1090;
+}
+
+.toast.show {
+    animation: toast-slide-in var(--motion-base) ease-out;
+}
+
+@keyframes toast-slide-in {
+    from {
+        opacity: 0;
+        transform: translateY(0.75rem);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsif: kolom kurang penting (mis. Alamat) disembunyikan di layar kecil. */
+@media (max-width: 991.98px) {
+    .col-optional {
+        display: none;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .chart-box {
+        height: 260px;
+    }
+
+    .page-title-actions .btn {
+        width: 100%;
+    }
+}
+
+/* Area sentuh minimal 40px untuk perangkat sentuh dan layar kecil. */
+@media (pointer: coarse), (max-width: 767.98px) {
+    .btn,
+    .page-link,
+    .form-select,
+    .form-control {
+        min-height: 2.5rem;
+    }
+
+    .btn {
+        display: inline-flex;
+        min-width: 2.5rem;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .btn-close {
+        padding: 0.75rem;
+    }
+}
+
+/* Hormati preferensi pengguna yang mengurangi animasi. */
+@media (prefers-reduced-motion: reduce) {
+    :root {
+        --motion-fast: 0ms;
+        --motion-base: 0ms;
+        --motion-slow: 0ms;
+    }
+
+    .toast.show {
+        animation: none;
+    }
+
+    .card-hover:hover {
+        transform: none;
+    }
 }

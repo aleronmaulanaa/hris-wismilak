@@ -22,7 +22,7 @@
 
     <div class="row g-3 mb-3">
         <div class="col-lg-6">
-            <div class="card shadow-sm border-0 h-100">
+            <div class="card card-hover shadow-sm border-0 h-100">
                 <div class="card-body">
                     <h2 class="h6 mb-3">Jawaban Benar per Pertanyaan</h2>
                     <div class="table-responsive">
@@ -34,7 +34,9 @@
                                     <th scope="col" class="text-end">Pegawai Benar</th>
                                 </tr>
                             </thead>
-                            <tbody id="question-table"></tbody>
+                            <tbody id="question-table">
+                                <x-table-loading-row colspan="3" />
+                            </tbody>
                         </table>
                     </div>
                 </div>
@@ -48,7 +50,7 @@
 
     <div class="row g-3">
         <div class="col-lg-5">
-            <div class="card shadow-sm border-0 h-100">
+            <div class="card card-hover shadow-sm border-0 h-100">
                 <div class="card-body">
                     <h2 class="h6 mb-3">Rata-rata Nilai per Departemen</h2>
                     <div class="table-responsive">
@@ -60,7 +62,9 @@
                                     <th scope="col" class="text-end">Rata-rata</th>
                                 </tr>
                             </thead>
-                            <tbody id="departemen-table"></tbody>
+                            <tbody id="departemen-table">
+                                <x-table-loading-row colspan="3" />
+                            </tbody>
                         </table>
                     </div>
                 </div>

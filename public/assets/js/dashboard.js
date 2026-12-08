@@ -5,10 +5,18 @@
 (function ($) {
     'use strict';
 
-    const BAR_COLOR = '#8b1d1d';
+    // Nama variabel CSS palet (app.css); nilainya dibaca saat grafik digambar.
+    const BAR_COLOR_VAR = '--brand-secondary';
+    const TEXT_COLOR_VAR = '--text-main';
+    const TABLE_COLUMN_COUNT = 3;
     const EMPTY_VALUE = '-';
     const SCORE_DECIMALS = 2;
+    const EMPTY_TABLE_MESSAGE = 'Belum ada data untuk ditampilkan.';
     const LOAD_ERROR_MESSAGE = 'Data dashboard gagal dimuat. Silakan muat ulang halaman.';
+
+    function applyChartTheme() {
+        Chart.defaults.color = App.cssVar(TEXT_COLOR_VAR);
+    }
 
     // Nilai null berarti belum ada pegawai yang mengisi kuis, jadi ditampilkan "-" bukan 0.
     function formatScore(score) {
@@ -32,6 +40,17 @@
         return $row;
     }
 
+    // Satu baris pesan selebar tabel, dipakai saat data kosong atau gagal dimuat.
+    function createMessageRow(message) {
+        return $('<tr>').append(
+            $('<td>', { colspan: TABLE_COLUMN_COUNT, class: 'empty-state', text: message }),
+        );
+    }
+
+    function fillTable(selector, rows) {
+        $(selector).empty().append(rows.length > 0 ? rows : createMessageRow(EMPTY_TABLE_MESSAGE));
+    }
+
     function renderQuestionTable(questions) {
         const rows = questions.map(function (question, index) {
             return createRow([
@@ -41,7 +60,7 @@
             ]);
         });
 
-        $('#question-table').empty().append(rows);
+        fillTable('#question-table', rows);
     }
 
     function renderDepartemenTable(departemen) {
@@ -53,15 +72,17 @@
             ]);
         });
 
-        $('#departemen-table').empty().append(rows);
+        fillTable('#departemen-table', rows);
     }
 
     function drawBarChart(canvasId, labels, data, label) {
-        new Chart(document.getElementById(canvasId), {
+        const canvas = document.getElementById(canvasId);
+
+        new Chart(canvas, {
             type: 'bar',
             data: {
                 labels: labels,
-                datasets: [{ label: label, data: data, backgroundColor: BAR_COLOR }],
+                datasets: [{ label: label, data: data, backgroundColor: App.cssVar(BAR_COLOR_VAR) }],
             },
             options: {
                 maintainAspectRatio: false,
@@ -70,6 +91,18 @@
                 scales: { y: { beginAtZero: true, ticks: { precision: 0 } } },
             },
         });
+        App.hideLoading(canvas.parentElement);
+    }
+
+    // Saat gagal, tabel & grafik menampilkan pesan error agar tidak terus terlihat "memuat".
+    function renderLoadError() {
+        $('#dashboard-scope').text(EMPTY_VALUE);
+        $('[data-metric]').text(EMPTY_VALUE);
+        $('#question-table, #departemen-table').empty().append(createMessageRow(LOAD_ERROR_MESSAGE));
+        $('.chart-box').each(function () {
+            App.showLoadingError(this, LOAD_ERROR_MESSAGE);
+        });
+        App.showToast(LOAD_ERROR_MESSAGE, 'error');
     }
 
     function renderDashboard(dashboard) {
@@ -97,11 +130,9 @@
             .done(function (response) {
                 renderDashboard(response.data);
             })
-            .fail(function () {
-                $('#dashboard-scope').text(EMPTY_VALUE);
-                App.showToast(LOAD_ERROR_MESSAGE, 'error');
-            });
+            .fail(renderLoadError);
     }
 
+    applyChartTheme();
     loadDashboard();
 })(jQuery);

@@ -5,9 +5,15 @@
 (function ($) {
     'use strict';
 
-    const GENDER_COLORS = ['#0d6efd', '#dc3545'];
-    const DEPARTEMEN_COLOR = '#8b1d1d';
+    // Nama variabel CSS palet (app.css); nilainya dibaca saat grafik digambar.
+    const GENDER_COLOR_VARS = ['--brand-secondary', '--brand-accent'];
+    const DEPARTEMEN_COLOR_VAR = '--brand-secondary';
+    const TEXT_COLOR_VAR = '--text-main';
     const LOAD_ERROR_MESSAGE = 'Data grafik gagal dimuat. Silakan muat ulang halaman.';
+
+    function applyChartTheme() {
+        Chart.defaults.color = App.cssVar(TEXT_COLOR_VAR);
+    }
 
     function loadChartData(canvas) {
         return $.get($(canvas).data('url')).then(function (response) {
@@ -20,7 +26,7 @@
             type: 'pie',
             data: {
                 labels: chartData.labels,
-                datasets: [{ data: chartData.data, backgroundColor: GENDER_COLORS }],
+                datasets: [{ data: chartData.data, backgroundColor: GENDER_COLOR_VARS.map(App.cssVar) }],
             },
             options: {
                 maintainAspectRatio: false,
@@ -34,7 +40,9 @@
             type: 'bar',
             data: {
                 labels: chartData.labels,
-                datasets: [{ label: 'Jumlah pegawai', data: chartData.data, backgroundColor: DEPARTEMEN_COLOR }],
+                datasets: [
+                    { label: 'Jumlah pegawai', data: chartData.data, backgroundColor: App.cssVar(DEPARTEMEN_COLOR_VAR) },
+                ],
             },
             options: {
                 maintainAspectRatio: false,
@@ -51,12 +59,15 @@
         loadChartData(canvas)
             .done(function (chartData) {
                 drawChart(canvas, chartData);
+                App.hideLoading(canvas.parentElement);
             })
             .fail(function () {
+                App.showLoadingError(canvas.parentElement, LOAD_ERROR_MESSAGE);
                 App.showToast(LOAD_ERROR_MESSAGE, 'error');
             });
     }
 
+    applyChartTheme();
     renderChart('gender-chart', drawGenderChart);
     renderChart('departemen-chart', drawDepartemenChart);
 })(jQuery);

@@ -10,7 +10,7 @@
                     <h1 class="h4 mb-1">Login</h1>
                     <p class="text-body-secondary small mb-4">Masuk menggunakan akun HRIS Anda.</p>
 
-                    <form method="POST" action="{{ route('login.attempt') }}" novalidate>
+                    <form method="POST" action="{{ route('login.attempt') }}" novalidate data-loading-form>
                         @csrf
                         <div class="mb-3">
                             <label for="username" class="form-label">Username</label>
@@ -30,7 +30,7 @@
                                 <div class="invalid-feedback">{{ $message }}</div>
                             @enderror
                         </div>
-                        <button type="submit" class="btn btn-brand w-100">Masuk</button>
+                        <button type="submit" class="btn btn-brand w-100" data-loading-label="Memproses...">Masuk</button>
                     </form>
                 </div>
             </div>

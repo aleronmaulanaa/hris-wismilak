@@ -1,8 +1,6 @@
-/* Gaya halaman Struktur Organisasi (plugin OrgChart). */
+/* Gaya halaman Struktur Organisasi (plugin OrgChart). Warna level memakai palet di app.css. */
 :root {
-    --org-level-1: #8b1d1d;
-    --org-level-2: #0d6efd;
-    --org-level-3: #198754;
+    --org-line-color: rgba(var(--brand-secondary-rgb), 0.55);
 }
 
 /* Area diagram dibatasi tingginya; diagram digulir (scroll) dan di-zoom di dalamnya. */
@@ -14,6 +12,14 @@
     border: 1px solid var(--bs-border-color);
     border-radius: var(--bs-border-radius);
     background-color: var(--bs-body-bg);
+}
+
+/* Di ponsel tinggi area mengikuti layar agar tombol zoom dan diagram terlihat bersamaan. */
+@media (max-width: 767.98px) {
+    #orgchart-container {
+        height: 70vh;
+        min-height: 360px;
+    }
 }
 
 /*
@@ -30,9 +36,26 @@
     width: 190px;
 }
 
+/* Garis penghubung & hover bawaan plugin (merah/kuning) diganti palet Wismilak. */
+#orgchart-container .orgchart .hierarchy::before,
+#orgchart-container .orgchart .nodes.vertical .hierarchy::before,
+#orgchart-container .orgchart .nodes.vertical .hierarchy::after {
+    border-color: var(--org-line-color);
+}
+
+#orgchart-container .orgchart .hierarchy:not(.couple) > .node:has(+ .nodes)::after,
+#orgchart-container .orgchart > ul > li > ul li > .node:not(.outsider)::before {
+    background-color: var(--org-line-color);
+}
+
+#orgchart-container .orgchart .node:hover {
+    background-color: var(--brand-accent-soft);
+    transition: background-color var(--motion-base) ease-in-out;
+}
+
 .org-node {
     overflow: hidden;
-    border: 2px solid var(--org-color);
+    border: 2px solid var(--org-border);
     border-radius: 0.5rem;
     background-color: #fff;
     text-align: left;
@@ -43,8 +66,8 @@
     padding: 0.25rem 0.5rem;
     font-size: 0.85rem;
     font-weight: 600;
-    color: #fff;
-    background-color: var(--org-color);
+    color: var(--org-header-text);
+    background-color: var(--org-header-bg);
 }
 
 .org-node-title,
@@ -65,17 +88,26 @@
     color: var(--bs-secondary-color);
 }
 
-/* Warna per level jabatan (asumsi A2): dipakai node dan legenda. */
+/*
+ * Warna per level jabatan (asumsi A2): dipakai node dan legenda. Staff memakai latar krem
+ * dengan teks gelap karena teks putih di atas krem tidak terbaca; emas hanya sebagai border.
+ */
 .org-level-1 {
-    --org-color: var(--org-level-1);
+    --org-border: var(--brand-primary);
+    --org-header-bg: var(--brand-primary);
+    --org-header-text: #fff;
 }
 
 .org-level-2 {
-    --org-color: var(--org-level-2);
+    --org-border: var(--brand-secondary);
+    --org-header-bg: var(--brand-secondary);
+    --org-header-text: #fff;
 }
 
 .org-level-3 {
-    --org-color: var(--org-level-3);
+    --org-border: var(--brand-accent);
+    --org-header-bg: var(--surface-soft);
+    --org-header-text: var(--text-main);
 }
 
 .legend-swatch {
@@ -84,6 +116,7 @@
     height: 0.85rem;
     margin-right: 0.35rem;
     vertical-align: -0.1rem;
+    border: 2px solid var(--org-border);
     border-radius: 0.2rem;
-    background-color: var(--org-color);
+    background-color: var(--org-header-bg);
 }

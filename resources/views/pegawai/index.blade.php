@@ -16,7 +16,7 @@
          data-destroy-url="{{ route('pegawai.destroy', ['pegawai' => '__ID__']) }}"
          data-can-manage="{{ auth()->check() ? 'true' : 'false' }}">
         <div class="card-body">
-            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3 page-title-actions">
                 <div>
                     <h1 class="h4 mb-1">Daftar Pegawai</h1>
                     <p class="text-body-secondary mb-0">Pegawai aktif beserta jabatan, departemen, dan keahliannya.</p>
@@ -27,7 +27,7 @@
             </div>
 
             <div class="row g-2 mb-3">
-                <div class="col-sm-6 col-md-4 col-lg-3">
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
                     <label for="filter-departemen" class="form-label small text-body-secondary mb-1">Departemen</label>
                     <select class="form-select form-select-sm" id="filter-departemen">
                         <option value="">Semua departemen</option>
@@ -36,7 +36,7 @@
                         @endforeach
                     </select>
                 </div>
-                <div class="col-sm-6 col-md-4 col-lg-3">
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
                     <label for="filter-gender" class="form-label small text-body-secondary mb-1">Gender</label>
                     <select class="form-select form-select-sm" id="filter-gender">
                         <option value="">Semua gender</option>
@@ -56,7 +56,7 @@
                             <th>Gender</th>
                             <th>Jabatan</th>
                             <th>Departemen</th>
-                            <th>Alamat</th>
+                            <th class="col-optional">Alamat</th>
                             <th>Keahlian</th>
                             <th class="text-end">Aksi</th>
                         </tr>
