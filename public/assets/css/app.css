@@ -34,3 +34,9 @@
 .keahlian-badges .badge {
     margin: 0 0.25rem 0.25rem 0;
 }
+
+/* Tinggi tetap agar grafik Chart.js (maintainAspectRatio: false) tidak melebar tak terbatas. */
+.chart-box {
+    position: relative;
+    height: 320px;
+}

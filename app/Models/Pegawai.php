@@ -58,6 +58,27 @@ class Pegawai extends Model
         return $query->where('active', self::STATUS_ACTIVE);
     }
 
+    public function scopeGenderTotals(Builder $query): Builder
+    {
+        return $query->select('gender')->selectRaw('COUNT(*) AS total')->groupBy('gender');
+    }
+
+    /**
+     * Data pie chart gender dari pegawai aktif (US-02). Gender yang tidak punya pegawai
+     * tetap dikirim dengan 0 agar urutan label (Pria, Wanita) selalu sama.
+     *
+     * @return array{labels: list<string>, data: list<int>}
+     */
+    public static function genderStatistic(): array
+    {
+        $totals = self::active()->genderTotals()->pluck('total', 'gender');
+
+        return [
+            'labels' => array_values(self::GENDER_LABELS),
+            'data' => array_map(fn (string $gender): int => (int) ($totals[$gender] ?? 0), array_keys(self::GENDER_LABELS)),
+        ];
+    }
+
     /**
      * Filter opsional daftar pegawai: departemen (lewat jabatan) dan gender.
      *
