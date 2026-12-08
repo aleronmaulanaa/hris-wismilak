@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Controllers\AuthController;
+use App\Http\Controllers\DashboardController;
 use App\Http\Controllers\OrgChartController;
 use App\Http\Controllers\PegawaiController;
 use App\Http\Controllers\StatistikController;
@@ -36,4 +37,10 @@ Route::post('/logout', [AuthController::class, 'logout'])->middleware('auth')->n
 Route::middleware(['auth', 'manager'])->group(function () {
     Route::get('/struktur-organisasi', [OrgChartController::class, 'index'])->name('struktur-organisasi.index');
     Route::get('/struktur-organisasi/data', [OrgChartController::class, 'data'])->name('struktur-organisasi.data');
+});
+
+// Dashboard untuk semua yang login; cakupan datanya (bawahan atau diri sendiri) ditentukan di QuizAnalyticsService (BR-05).
+Route::middleware('auth')->group(function () {
+    Route::get('/dashboard', [DashboardController::class, 'index'])->name('dashboard.index');
+    Route::get('/dashboard/data', [DashboardController::class, 'data'])->name('dashboard.data');
 });
