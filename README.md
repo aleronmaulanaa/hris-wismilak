@@ -16,7 +16,7 @@ Aplikasi web internal untuk mengelola data induk pegawai, memantau komposisi peg
 ## Instalasi
 
 ```bash
-git clone <url-repo> hris-wismilak && cd hris-wismilak
+git clone https://github.com/aleronmaulanaa/hris-wismilak.git hris-wismilak && cd hris-wismilak
 composer install
 cp .env.example .env        # sesuaikan DB_USERNAME & DB_PASSWORD
 php artisan key:generate
