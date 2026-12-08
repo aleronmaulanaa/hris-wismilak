@@ -35,4 +35,15 @@ class AuthAccount extends Authenticatable
     {
         return $query->where('active', self::STATUS_ACTIVE);
     }
+
+    /**
+     * Manager = pegawai yang jabatannya kepala departemen (iskepaladepartement = 1).
+     * loadMissing() memuat relasi sekali saja, jadi aman dipanggil berulang dari view.
+     */
+    public function isManager(): bool
+    {
+        $this->loadMissing('pegawai.jabatan');
+
+        return $this->pegawai?->jabatan?->isKepalaDepartemen() ?? false;
+    }
 }

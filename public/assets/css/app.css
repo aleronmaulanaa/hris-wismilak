@@ -1,0 +1,16 @@
+/* Gaya umum aplikasi; gaya per halaman ditambahkan di file terpisah bila diperlukan. */
+:root {
+    --brand-color: #8b1d1d;
+}
+
+.bg-brand {
+    background-color: var(--brand-color);
+}
+
+.navbar .nav-link.active {
+    font-weight: 600;
+}
+
+.toast-container {
+    z-index: 1090;
+}
