@@ -62,6 +62,16 @@ Library frontend sudah tersedia di `public/assets/vendor`, jadi `npm install` ti
 
 Session, cache, dan queue memakai driver `file`/`sync`, sehingga database hanya berisi 9 tabel soal (+ tabel `migrations`).
 
+## Cara Penggunaan
+
+1. **Tanpa login:** buka halaman Pegawai untuk melihat, mencari, dan memfilter pegawai per departemen/gender, lalu halaman Statistik untuk melihat Pie Chart gender dan Bar Chart departemen.
+2. **Login sebagai Manager** (contoh `Nadia` / `123456`):
+   - tambah, ubah, dan hapus pegawai lewat tombol di halaman Pegawai;
+   - buka Struktur Organisasi; zoom dengan tombol `-`, `+`, `Reset`, pinch trackpad, atau Ctrl + scroll;
+   - buka Dashboard untuk melihat 5 metrik kuis & keahlian bawahan.
+3. **Login sebagai `Dani` / `123456`** (non-Manager): menu Struktur Organisasi tidak muncul, membuka `/struktur-organisasi` langsung menghasilkan 403, dan Dashboard hanya berisi data pribadi.
+4. **Logout** lewat tombol di navbar.
+
 ## Akun uji (password semua: `123456`)
 
 | Username | Pegawai | Jabatan | Keterangan |
