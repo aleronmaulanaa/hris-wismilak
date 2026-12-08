@@ -1,0 +1,2876 @@
+[
+ {
+  "id": 1,
+  "jawabanpegawaiid": 1,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 2,
+  "jawabanpegawaiid": 1,
+  "questionid": 2,
+  "answer": "5,6,7"
+ },
+ {
+  "id": 3,
+  "jawabanpegawaiid": 1,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 4,
+  "jawabanpegawaiid": 1,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 5,
+  "jawabanpegawaiid": 1,
+  "questionid": 5,
+  "answer": "22"
+ },
+ {
+  "id": 6,
+  "jawabanpegawaiid": 2,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 7,
+  "jawabanpegawaiid": 2,
+  "questionid": 2,
+  "answer": "5,6,8"
+ },
+ {
+  "id": 8,
+  "jawabanpegawaiid": 2,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 9,
+  "jawabanpegawaiid": 2,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 10,
+  "jawabanpegawaiid": 2,
+  "questionid": 5,
+  "answer": "22,25"
+ },
+ {
+  "id": 11,
+  "jawabanpegawaiid": 3,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 12,
+  "jawabanpegawaiid": 3,
+  "questionid": 2,
+  "answer": "5,6,7"
+ },
+ {
+  "id": 13,
+  "jawabanpegawaiid": 3,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 14,
+  "jawabanpegawaiid": 3,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 15,
+  "jawabanpegawaiid": 3,
+  "questionid": 5,
+  "answer": "22"
+ },
+ {
+  "id": 16,
+  "jawabanpegawaiid": 4,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 17,
+  "jawabanpegawaiid": 4,
+  "questionid": 2,
+  "answer": "5,6,7"
+ },
+ {
+  "id": 18,
+  "jawabanpegawaiid": 4,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 19,
+  "jawabanpegawaiid": 4,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 20,
+  "jawabanpegawaiid": 4,
+  "questionid": 5,
+  "answer": "22"
+ },
+ {
+  "id": 21,
+  "jawabanpegawaiid": 5,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 22,
+  "jawabanpegawaiid": 5,
+  "questionid": 2,
+  "answer": "5,6,8"
+ },
+ {
+  "id": 23,
+  "jawabanpegawaiid": 5,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 24,
+  "jawabanpegawaiid": 5,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 25,
+  "jawabanpegawaiid": 5,
+  "questionid": 5,
+  "answer": "22,25"
+ },
+ {
+  "id": 26,
+  "jawabanpegawaiid": 6,
+  "questionid": 1,
+  "answer": "4"
+ },
+ {
+  "id": 27,
+  "jawabanpegawaiid": 6,
+  "questionid": 2,
+  "answer": "6,8"
+ },
+ {
+  "id": 28,
+  "jawabanpegawaiid": 6,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 29,
+  "jawabanpegawaiid": 6,
+  "questionid": 4,
+  "answer": "14,15"
+ },
+ {
+  "id": 30,
+  "jawabanpegawaiid": 6,
+  "questionid": 5,
+  "answer": "22,25"
+ },
+ {
+  "id": 31,
+  "jawabanpegawaiid": 7,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 32,
+  "jawabanpegawaiid": 7,
+  "questionid": 2,
+  "answer": "5,6,7"
+ },
+ {
+  "id": 33,
+  "jawabanpegawaiid": 7,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 34,
+  "jawabanpegawaiid": 7,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 35,
+  "jawabanpegawaiid": 7,
+  "questionid": 5,
+  "answer": "22"
+ },
+ {
+  "id": 36,
+  "jawabanpegawaiid": 8,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 37,
+  "jawabanpegawaiid": 8,
+  "questionid": 2,
+  "answer": "5,6,8"
+ },
+ {
+  "id": 38,
+  "jawabanpegawaiid": 8,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 39,
+  "jawabanpegawaiid": 8,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 40,
+  "jawabanpegawaiid": 8,
+  "questionid": 5,
+  "answer": "22,25"
+ },
+ {
+  "id": 41,
+  "jawabanpegawaiid": 9,
+  "questionid": 1,
+  "answer": "4"
+ },
+ {
+  "id": 42,
+  "jawabanpegawaiid": 9,
+  "questionid": 2,
+  "answer": "6,8"
+ },
+ {
+  "id": 43,
+  "jawabanpegawaiid": 9,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 44,
+  "jawabanpegawaiid": 9,
+  "questionid": 4,
+  "answer": "14,15"
+ },
+ {
+  "id": 45,
+  "jawabanpegawaiid": 9,
+  "questionid": 5,
+  "answer": "22,25"
+ },
+ {
+  "id": 46,
+  "jawabanpegawaiid": 10,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 47,
+  "jawabanpegawaiid": 10,
+  "questionid": 2,
+  "answer": "5,6,8"
+ },
+ {
+  "id": 48,
+  "jawabanpegawaiid": 10,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 49,
+  "jawabanpegawaiid": 10,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 50,
+  "jawabanpegawaiid": 10,
+  "questionid": 5,
+  "answer": "22,25"
+ },
+ {
+  "id": 51,
+  "jawabanpegawaiid": 11,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 52,
+  "jawabanpegawaiid": 11,
+  "questionid": 2,
+  "answer": "5,6,7"
+ },
+ {
+  "id": 53,
+  "jawabanpegawaiid": 11,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 54,
+  "jawabanpegawaiid": 11,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 55,
+  "jawabanpegawaiid": 11,
+  "questionid": 5,
+  "answer": "22"
+ },
+ {
+  "id": 56,
+  "jawabanpegawaiid": 12,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 57,
+  "jawabanpegawaiid": 12,
+  "questionid": 2,
+  "answer": "5,6,8"
+ },
+ {
+  "id": 58,
+  "jawabanpegawaiid": 12,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 59,
+  "jawabanpegawaiid": 12,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 60,
+  "jawabanpegawaiid": 12,
+  "questionid": 5,
+  "answer": "22,25"
+ },
+ {
+  "id": 61,
+  "jawabanpegawaiid": 13,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 62,
+  "jawabanpegawaiid": 13,
+  "questionid": 2,
+  "answer": "5,6,7"
+ },
+ {
+  "id": 63,
+  "jawabanpegawaiid": 13,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 64,
+  "jawabanpegawaiid": 13,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 65,
+  "jawabanpegawaiid": 13,
+  "questionid": 5,
+  "answer": "22"
+ },
+ {
+  "id": 66,
+  "jawabanpegawaiid": 14,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 67,
+  "jawabanpegawaiid": 14,
+  "questionid": 2,
+  "answer": "5,6,8"
+ },
+ {
+  "id": 68,
+  "jawabanpegawaiid": 14,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 69,
+  "jawabanpegawaiid": 14,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 70,
+  "jawabanpegawaiid": 14,
+  "questionid": 5,
+  "answer": "22,25"
+ },
+ {
+  "id": 71,
+  "jawabanpegawaiid": 15,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 72,
+  "jawabanpegawaiid": 15,
+  "questionid": 2,
+  "answer": "5,6,7"
+ },
+ {
+  "id": 73,
+  "jawabanpegawaiid": 15,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 74,
+  "jawabanpegawaiid": 15,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 75,
+  "jawabanpegawaiid": 15,
+  "questionid": 5,
+  "answer": "22"
+ },
+ {
+  "id": 76,
+  "jawabanpegawaiid": 16,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 77,
+  "jawabanpegawaiid": 16,
+  "questionid": 2,
+  "answer": "5,6,7"
+ },
+ {
+  "id": 78,
+  "jawabanpegawaiid": 16,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 79,
+  "jawabanpegawaiid": 16,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 80,
+  "jawabanpegawaiid": 16,
+  "questionid": 5,
+  "answer": "22"
+ },
+ {
+  "id": 81,
+  "jawabanpegawaiid": 17,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 82,
+  "jawabanpegawaiid": 17,
+  "questionid": 2,
+  "answer": "5,6,8"
+ },
+ {
+  "id": 83,
+  "jawabanpegawaiid": 17,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 84,
+  "jawabanpegawaiid": 17,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 85,
+  "jawabanpegawaiid": 17,
+  "questionid": 5,
+  "answer": "22,25"
+ },
+ {
+  "id": 86,
+  "jawabanpegawaiid": 18,
+  "questionid": 1,
+  "answer": "1"
+ },
+ {
+  "id": 87,
+  "jawabanpegawaiid": 18,
+  "questionid": 2,
+  "answer": "5,6,8"
+ },
+ {
+  "id": 88,
+  "jawabanpegawaiid": 18,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 89,
+  "jawabanpegawaiid": 18,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 90,
+  "jawabanpegawaiid": 18,
+  "questionid": 5,
+  "answer": "23,26"
+ },
+ {
+  "id": 91,
+  "jawabanpegawaiid": 19,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 92,
+  "jawabanpegawaiid": 19,
+  "questionid": 2,
+  "answer": "5,6,8"
+ },
+ {
+  "id": 93,
+  "jawabanpegawaiid": 19,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 94,
+  "jawabanpegawaiid": 19,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 95,
+  "jawabanpegawaiid": 19,
+  "questionid": 5,
+  "answer": "22,25"
+ },
+ {
+  "id": 96,
+  "jawabanpegawaiid": 20,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 97,
+  "jawabanpegawaiid": 20,
+  "questionid": 2,
+  "answer": "5,6,8"
+ },
+ {
+  "id": 98,
+  "jawabanpegawaiid": 20,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 99,
+  "jawabanpegawaiid": 20,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 100,
+  "jawabanpegawaiid": 20,
+  "questionid": 5,
+  "answer": "22,25"
+ },
+ {
+  "id": 101,
+  "jawabanpegawaiid": 21,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 102,
+  "jawabanpegawaiid": 21,
+  "questionid": 2,
+  "answer": "5,6,8"
+ },
+ {
+  "id": 103,
+  "jawabanpegawaiid": 21,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 104,
+  "jawabanpegawaiid": 21,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 105,
+  "jawabanpegawaiid": 21,
+  "questionid": 5,
+  "answer": "22,25"
+ },
+ {
+  "id": 106,
+  "jawabanpegawaiid": 22,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 107,
+  "jawabanpegawaiid": 22,
+  "questionid": 2,
+  "answer": "5,6,8"
+ },
+ {
+  "id": 108,
+  "jawabanpegawaiid": 22,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 109,
+  "jawabanpegawaiid": 22,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 110,
+  "jawabanpegawaiid": 22,
+  "questionid": 5,
+  "answer": "22,25"
+ },
+ {
+  "id": 111,
+  "jawabanpegawaiid": 23,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 112,
+  "jawabanpegawaiid": 23,
+  "questionid": 2,
+  "answer": "5,6,7"
+ },
+ {
+  "id": 113,
+  "jawabanpegawaiid": 23,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 114,
+  "jawabanpegawaiid": 23,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 115,
+  "jawabanpegawaiid": 23,
+  "questionid": 5,
+  "answer": "22"
+ },
+ {
+  "id": 116,
+  "jawabanpegawaiid": 24,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 117,
+  "jawabanpegawaiid": 24,
+  "questionid": 2,
+  "answer": "5,6,8"
+ },
+ {
+  "id": 118,
+  "jawabanpegawaiid": 24,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 119,
+  "jawabanpegawaiid": 24,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 120,
+  "jawabanpegawaiid": 24,
+  "questionid": 5,
+  "answer": "22,25"
+ },
+ {
+  "id": 121,
+  "jawabanpegawaiid": 25,
+  "questionid": 1,
+  "answer": "1"
+ },
+ {
+  "id": 122,
+  "jawabanpegawaiid": 25,
+  "questionid": 2,
+  "answer": "5,6,8"
+ },
+ {
+  "id": 123,
+  "jawabanpegawaiid": 25,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 124,
+  "jawabanpegawaiid": 25,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 125,
+  "jawabanpegawaiid": 25,
+  "questionid": 5,
+  "answer": "23,26"
+ },
+ {
+  "id": 126,
+  "jawabanpegawaiid": 26,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 127,
+  "jawabanpegawaiid": 26,
+  "questionid": 2,
+  "answer": "5,6,8"
+ },
+ {
+  "id": 128,
+  "jawabanpegawaiid": 26,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 129,
+  "jawabanpegawaiid": 26,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 130,
+  "jawabanpegawaiid": 26,
+  "questionid": 5,
+  "answer": "22,25"
+ },
+ {
+  "id": 131,
+  "jawabanpegawaiid": 27,
+  "questionid": 1,
+  "answer": "1"
+ },
+ {
+  "id": 132,
+  "jawabanpegawaiid": 27,
+  "questionid": 2,
+  "answer": "5,6,8"
+ },
+ {
+  "id": 133,
+  "jawabanpegawaiid": 27,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 134,
+  "jawabanpegawaiid": 27,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 135,
+  "jawabanpegawaiid": 27,
+  "questionid": 5,
+  "answer": "23,26"
+ },
+ {
+  "id": 136,
+  "jawabanpegawaiid": 28,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 137,
+  "jawabanpegawaiid": 28,
+  "questionid": 2,
+  "answer": "5,6,7"
+ },
+ {
+  "id": 138,
+  "jawabanpegawaiid": 28,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 139,
+  "jawabanpegawaiid": 28,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 140,
+  "jawabanpegawaiid": 28,
+  "questionid": 5,
+  "answer": "22"
+ },
+ {
+  "id": 141,
+  "jawabanpegawaiid": 29,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 142,
+  "jawabanpegawaiid": 29,
+  "questionid": 2,
+  "answer": "5,6,8"
+ },
+ {
+  "id": 143,
+  "jawabanpegawaiid": 29,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 144,
+  "jawabanpegawaiid": 29,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 145,
+  "jawabanpegawaiid": 29,
+  "questionid": 5,
+  "answer": "22,25"
+ },
+ {
+  "id": 146,
+  "jawabanpegawaiid": 30,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 147,
+  "jawabanpegawaiid": 30,
+  "questionid": 2,
+  "answer": "5,6,7"
+ },
+ {
+  "id": 148,
+  "jawabanpegawaiid": 30,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 149,
+  "jawabanpegawaiid": 30,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 150,
+  "jawabanpegawaiid": 30,
+  "questionid": 5,
+  "answer": "22"
+ },
+ {
+  "id": 151,
+  "jawabanpegawaiid": 31,
+  "questionid": 1,
+  "answer": "1"
+ },
+ {
+  "id": 152,
+  "jawabanpegawaiid": 31,
+  "questionid": 2,
+  "answer": "5,6,8"
+ },
+ {
+  "id": 153,
+  "jawabanpegawaiid": 31,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 154,
+  "jawabanpegawaiid": 31,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 155,
+  "jawabanpegawaiid": 31,
+  "questionid": 5,
+  "answer": "23,26"
+ },
+ {
+  "id": 156,
+  "jawabanpegawaiid": 32,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 157,
+  "jawabanpegawaiid": 32,
+  "questionid": 2,
+  "answer": "5,6,8"
+ },
+ {
+  "id": 158,
+  "jawabanpegawaiid": 32,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 159,
+  "jawabanpegawaiid": 32,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 160,
+  "jawabanpegawaiid": 32,
+  "questionid": 5,
+  "answer": "22,25"
+ },
+ {
+  "id": 161,
+  "jawabanpegawaiid": 33,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 162,
+  "jawabanpegawaiid": 33,
+  "questionid": 2,
+  "answer": "5,6,7"
+ },
+ {
+  "id": 163,
+  "jawabanpegawaiid": 33,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 164,
+  "jawabanpegawaiid": 33,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 165,
+  "jawabanpegawaiid": 33,
+  "questionid": 5,
+  "answer": "22"
+ },
+ {
+  "id": 166,
+  "jawabanpegawaiid": 34,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 167,
+  "jawabanpegawaiid": 34,
+  "questionid": 2,
+  "answer": "5,6,7"
+ },
+ {
+  "id": 168,
+  "jawabanpegawaiid": 34,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 169,
+  "jawabanpegawaiid": 34,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 170,
+  "jawabanpegawaiid": 34,
+  "questionid": 5,
+  "answer": "22"
+ },
+ {
+  "id": 171,
+  "jawabanpegawaiid": 35,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 172,
+  "jawabanpegawaiid": 35,
+  "questionid": 2,
+  "answer": "5,6,8"
+ },
+ {
+  "id": 173,
+  "jawabanpegawaiid": 35,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 174,
+  "jawabanpegawaiid": 35,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 175,
+  "jawabanpegawaiid": 35,
+  "questionid": 5,
+  "answer": "22,25"
+ },
+ {
+  "id": 176,
+  "jawabanpegawaiid": 36,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 177,
+  "jawabanpegawaiid": 36,
+  "questionid": 2,
+  "answer": "5,6,7"
+ },
+ {
+  "id": 178,
+  "jawabanpegawaiid": 36,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 179,
+  "jawabanpegawaiid": 36,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 180,
+  "jawabanpegawaiid": 36,
+  "questionid": 5,
+  "answer": "22"
+ },
+ {
+  "id": 181,
+  "jawabanpegawaiid": 37,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 182,
+  "jawabanpegawaiid": 37,
+  "questionid": 2,
+  "answer": "5,6,8"
+ },
+ {
+  "id": 183,
+  "jawabanpegawaiid": 37,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 184,
+  "jawabanpegawaiid": 37,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 185,
+  "jawabanpegawaiid": 37,
+  "questionid": 5,
+  "answer": "22,25"
+ },
+ {
+  "id": 186,
+  "jawabanpegawaiid": 38,
+  "questionid": 1,
+  "answer": "4"
+ },
+ {
+  "id": 187,
+  "jawabanpegawaiid": 38,
+  "questionid": 2,
+  "answer": "6,8"
+ },
+ {
+  "id": 188,
+  "jawabanpegawaiid": 38,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 189,
+  "jawabanpegawaiid": 38,
+  "questionid": 4,
+  "answer": "14,15"
+ },
+ {
+  "id": 190,
+  "jawabanpegawaiid": 38,
+  "questionid": 5,
+  "answer": "22,25"
+ },
+ {
+  "id": 191,
+  "jawabanpegawaiid": 39,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 192,
+  "jawabanpegawaiid": 39,
+  "questionid": 2,
+  "answer": "5,6,8"
+ },
+ {
+  "id": 193,
+  "jawabanpegawaiid": 39,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 194,
+  "jawabanpegawaiid": 39,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 195,
+  "jawabanpegawaiid": 39,
+  "questionid": 5,
+  "answer": "22,25"
+ },
+ {
+  "id": 196,
+  "jawabanpegawaiid": 40,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 197,
+  "jawabanpegawaiid": 40,
+  "questionid": 2,
+  "answer": "5,6,7"
+ },
+ {
+  "id": 198,
+  "jawabanpegawaiid": 40,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 199,
+  "jawabanpegawaiid": 40,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 200,
+  "jawabanpegawaiid": 40,
+  "questionid": 5,
+  "answer": "22"
+ },
+ {
+  "id": 201,
+  "jawabanpegawaiid": 41,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 202,
+  "jawabanpegawaiid": 41,
+  "questionid": 2,
+  "answer": "5,6,7"
+ },
+ {
+  "id": 203,
+  "jawabanpegawaiid": 41,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 204,
+  "jawabanpegawaiid": 41,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 205,
+  "jawabanpegawaiid": 41,
+  "questionid": 5,
+  "answer": "22"
+ },
+ {
+  "id": 206,
+  "jawabanpegawaiid": 42,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 207,
+  "jawabanpegawaiid": 42,
+  "questionid": 2,
+  "answer": "5,6,8"
+ },
+ {
+  "id": 208,
+  "jawabanpegawaiid": 42,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 209,
+  "jawabanpegawaiid": 42,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 210,
+  "jawabanpegawaiid": 42,
+  "questionid": 5,
+  "answer": "22,25"
+ },
+ {
+  "id": 211,
+  "jawabanpegawaiid": 43,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 212,
+  "jawabanpegawaiid": 43,
+  "questionid": 2,
+  "answer": "5,6,7"
+ },
+ {
+  "id": 213,
+  "jawabanpegawaiid": 43,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 214,
+  "jawabanpegawaiid": 43,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 215,
+  "jawabanpegawaiid": 43,
+  "questionid": 5,
+  "answer": "22"
+ },
+ {
+  "id": 216,
+  "jawabanpegawaiid": 44,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 217,
+  "jawabanpegawaiid": 44,
+  "questionid": 2,
+  "answer": "5,6,7"
+ },
+ {
+  "id": 218,
+  "jawabanpegawaiid": 44,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 219,
+  "jawabanpegawaiid": 44,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 220,
+  "jawabanpegawaiid": 44,
+  "questionid": 5,
+  "answer": "22"
+ },
+ {
+  "id": 221,
+  "jawabanpegawaiid": 45,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 222,
+  "jawabanpegawaiid": 45,
+  "questionid": 2,
+  "answer": "5,6,8"
+ },
+ {
+  "id": 223,
+  "jawabanpegawaiid": 45,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 224,
+  "jawabanpegawaiid": 45,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 225,
+  "jawabanpegawaiid": 45,
+  "questionid": 5,
+  "answer": "22,25"
+ },
+ {
+  "id": 226,
+  "jawabanpegawaiid": 46,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 227,
+  "jawabanpegawaiid": 46,
+  "questionid": 2,
+  "answer": "5,6,7"
+ },
+ {
+  "id": 228,
+  "jawabanpegawaiid": 46,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 229,
+  "jawabanpegawaiid": 46,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 230,
+  "jawabanpegawaiid": 46,
+  "questionid": 5,
+  "answer": "22"
+ },
+ {
+  "id": 231,
+  "jawabanpegawaiid": 47,
+  "questionid": 1,
+  "answer": "4"
+ },
+ {
+  "id": 232,
+  "jawabanpegawaiid": 47,
+  "questionid": 2,
+  "answer": "6,8"
+ },
+ {
+  "id": 233,
+  "jawabanpegawaiid": 47,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 234,
+  "jawabanpegawaiid": 47,
+  "questionid": 4,
+  "answer": "14,15"
+ },
+ {
+  "id": 235,
+  "jawabanpegawaiid": 47,
+  "questionid": 5,
+  "answer": "22,25"
+ },
+ {
+  "id": 236,
+  "jawabanpegawaiid": 48,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 237,
+  "jawabanpegawaiid": 48,
+  "questionid": 2,
+  "answer": "5,6,8"
+ },
+ {
+  "id": 238,
+  "jawabanpegawaiid": 48,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 239,
+  "jawabanpegawaiid": 48,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 240,
+  "jawabanpegawaiid": 48,
+  "questionid": 5,
+  "answer": "22,25"
+ },
+ {
+  "id": 241,
+  "jawabanpegawaiid": 49,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 242,
+  "jawabanpegawaiid": 49,
+  "questionid": 2,
+  "answer": "5,6,7"
+ },
+ {
+  "id": 243,
+  "jawabanpegawaiid": 49,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 244,
+  "jawabanpegawaiid": 49,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 245,
+  "jawabanpegawaiid": 49,
+  "questionid": 5,
+  "answer": "22"
+ },
+ {
+  "id": 246,
+  "jawabanpegawaiid": 50,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 247,
+  "jawabanpegawaiid": 50,
+  "questionid": 2,
+  "answer": "5,6,7"
+ },
+ {
+  "id": 248,
+  "jawabanpegawaiid": 50,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 249,
+  "jawabanpegawaiid": 50,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 250,
+  "jawabanpegawaiid": 50,
+  "questionid": 5,
+  "answer": "22"
+ },
+ {
+  "id": 251,
+  "jawabanpegawaiid": 51,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 252,
+  "jawabanpegawaiid": 51,
+  "questionid": 2,
+  "answer": "5,6,8"
+ },
+ {
+  "id": 253,
+  "jawabanpegawaiid": 51,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 254,
+  "jawabanpegawaiid": 51,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 255,
+  "jawabanpegawaiid": 51,
+  "questionid": 5,
+  "answer": "22,25"
+ },
+ {
+  "id": 256,
+  "jawabanpegawaiid": 52,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 257,
+  "jawabanpegawaiid": 52,
+  "questionid": 2,
+  "answer": "5,6,7"
+ },
+ {
+  "id": 258,
+  "jawabanpegawaiid": 52,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 259,
+  "jawabanpegawaiid": 52,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 260,
+  "jawabanpegawaiid": 52,
+  "questionid": 5,
+  "answer": "22"
+ },
+ {
+  "id": 261,
+  "jawabanpegawaiid": 53,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 262,
+  "jawabanpegawaiid": 53,
+  "questionid": 2,
+  "answer": "5,6,8"
+ },
+ {
+  "id": 263,
+  "jawabanpegawaiid": 53,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 264,
+  "jawabanpegawaiid": 53,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 265,
+  "jawabanpegawaiid": 53,
+  "questionid": 5,
+  "answer": "22,25"
+ },
+ {
+  "id": 266,
+  "jawabanpegawaiid": 54,
+  "questionid": 1,
+  "answer": "1"
+ },
+ {
+  "id": 267,
+  "jawabanpegawaiid": 54,
+  "questionid": 2,
+  "answer": "5,6,8"
+ },
+ {
+  "id": 268,
+  "jawabanpegawaiid": 54,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 269,
+  "jawabanpegawaiid": 54,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 270,
+  "jawabanpegawaiid": 54,
+  "questionid": 5,
+  "answer": "23,26"
+ },
+ {
+  "id": 271,
+  "jawabanpegawaiid": 55,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 272,
+  "jawabanpegawaiid": 55,
+  "questionid": 2,
+  "answer": "5,6,8"
+ },
+ {
+  "id": 273,
+  "jawabanpegawaiid": 55,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 274,
+  "jawabanpegawaiid": 55,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 275,
+  "jawabanpegawaiid": 55,
+  "questionid": 5,
+  "answer": "22,25"
+ },
+ {
+  "id": 276,
+  "jawabanpegawaiid": 56,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 277,
+  "jawabanpegawaiid": 56,
+  "questionid": 2,
+  "answer": "5,6,7"
+ },
+ {
+  "id": 278,
+  "jawabanpegawaiid": 56,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 279,
+  "jawabanpegawaiid": 56,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 280,
+  "jawabanpegawaiid": 56,
+  "questionid": 5,
+  "answer": "22"
+ },
+ {
+  "id": 281,
+  "jawabanpegawaiid": 57,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 282,
+  "jawabanpegawaiid": 57,
+  "questionid": 2,
+  "answer": "5,6,8"
+ },
+ {
+  "id": 283,
+  "jawabanpegawaiid": 57,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 284,
+  "jawabanpegawaiid": 57,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 285,
+  "jawabanpegawaiid": 57,
+  "questionid": 5,
+  "answer": "22,25"
+ },
+ {
+  "id": 286,
+  "jawabanpegawaiid": 58,
+  "questionid": 1,
+  "answer": "1"
+ },
+ {
+  "id": 287,
+  "jawabanpegawaiid": 58,
+  "questionid": 2,
+  "answer": "5,6,8"
+ },
+ {
+  "id": 288,
+  "jawabanpegawaiid": 58,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 289,
+  "jawabanpegawaiid": 58,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 290,
+  "jawabanpegawaiid": 58,
+  "questionid": 5,
+  "answer": "23,26"
+ },
+ {
+  "id": 291,
+  "jawabanpegawaiid": 59,
+  "questionid": 1,
+  "answer": "1"
+ },
+ {
+  "id": 292,
+  "jawabanpegawaiid": 59,
+  "questionid": 2,
+  "answer": "5,6,8"
+ },
+ {
+  "id": 293,
+  "jawabanpegawaiid": 59,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 294,
+  "jawabanpegawaiid": 59,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 295,
+  "jawabanpegawaiid": 59,
+  "questionid": 5,
+  "answer": "23,26"
+ },
+ {
+  "id": 296,
+  "jawabanpegawaiid": 60,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 297,
+  "jawabanpegawaiid": 60,
+  "questionid": 2,
+  "answer": "5,6,8"
+ },
+ {
+  "id": 298,
+  "jawabanpegawaiid": 60,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 299,
+  "jawabanpegawaiid": 60,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 300,
+  "jawabanpegawaiid": 60,
+  "questionid": 5,
+  "answer": "22,25"
+ },
+ {
+  "id": 301,
+  "jawabanpegawaiid": 61,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 302,
+  "jawabanpegawaiid": 61,
+  "questionid": 2,
+  "answer": "5,6,7"
+ },
+ {
+  "id": 303,
+  "jawabanpegawaiid": 61,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 304,
+  "jawabanpegawaiid": 61,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 305,
+  "jawabanpegawaiid": 61,
+  "questionid": 5,
+  "answer": "22"
+ },
+ {
+  "id": 306,
+  "jawabanpegawaiid": 62,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 307,
+  "jawabanpegawaiid": 62,
+  "questionid": 2,
+  "answer": "5,6,8"
+ },
+ {
+  "id": 308,
+  "jawabanpegawaiid": 62,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 309,
+  "jawabanpegawaiid": 62,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 310,
+  "jawabanpegawaiid": 62,
+  "questionid": 5,
+  "answer": "22,25"
+ },
+ {
+  "id": 311,
+  "jawabanpegawaiid": 63,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 312,
+  "jawabanpegawaiid": 63,
+  "questionid": 2,
+  "answer": "5,6,8"
+ },
+ {
+  "id": 313,
+  "jawabanpegawaiid": 63,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 314,
+  "jawabanpegawaiid": 63,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 315,
+  "jawabanpegawaiid": 63,
+  "questionid": 5,
+  "answer": "22,25"
+ },
+ {
+  "id": 316,
+  "jawabanpegawaiid": 64,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 317,
+  "jawabanpegawaiid": 64,
+  "questionid": 2,
+  "answer": "5,6,8"
+ },
+ {
+  "id": 318,
+  "jawabanpegawaiid": 64,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 319,
+  "jawabanpegawaiid": 64,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 320,
+  "jawabanpegawaiid": 64,
+  "questionid": 5,
+  "answer": "22,25"
+ },
+ {
+  "id": 321,
+  "jawabanpegawaiid": 65,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 322,
+  "jawabanpegawaiid": 65,
+  "questionid": 2,
+  "answer": "5,6,8"
+ },
+ {
+  "id": 323,
+  "jawabanpegawaiid": 65,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 324,
+  "jawabanpegawaiid": 65,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 325,
+  "jawabanpegawaiid": 65,
+  "questionid": 5,
+  "answer": "22,25"
+ },
+ {
+  "id": 326,
+  "jawabanpegawaiid": 66,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 327,
+  "jawabanpegawaiid": 66,
+  "questionid": 2,
+  "answer": "5,6,7"
+ },
+ {
+  "id": 328,
+  "jawabanpegawaiid": 66,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 329,
+  "jawabanpegawaiid": 66,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 330,
+  "jawabanpegawaiid": 66,
+  "questionid": 5,
+  "answer": "22"
+ },
+ {
+  "id": 331,
+  "jawabanpegawaiid": 67,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 332,
+  "jawabanpegawaiid": 67,
+  "questionid": 2,
+  "answer": "5,6,8"
+ },
+ {
+  "id": 333,
+  "jawabanpegawaiid": 67,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 334,
+  "jawabanpegawaiid": 67,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 335,
+  "jawabanpegawaiid": 67,
+  "questionid": 5,
+  "answer": "22,25"
+ },
+ {
+  "id": 336,
+  "jawabanpegawaiid": 68,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 337,
+  "jawabanpegawaiid": 68,
+  "questionid": 2,
+  "answer": "5,6,7"
+ },
+ {
+  "id": 338,
+  "jawabanpegawaiid": 68,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 339,
+  "jawabanpegawaiid": 68,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 340,
+  "jawabanpegawaiid": 68,
+  "questionid": 5,
+  "answer": "22"
+ },
+ {
+  "id": 341,
+  "jawabanpegawaiid": 69,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 342,
+  "jawabanpegawaiid": 69,
+  "questionid": 2,
+  "answer": "5,6,7"
+ },
+ {
+  "id": 343,
+  "jawabanpegawaiid": 69,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 344,
+  "jawabanpegawaiid": 69,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 345,
+  "jawabanpegawaiid": 69,
+  "questionid": 5,
+  "answer": "22"
+ },
+ {
+  "id": 346,
+  "jawabanpegawaiid": 70,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 347,
+  "jawabanpegawaiid": 70,
+  "questionid": 2,
+  "answer": "5,6,8"
+ },
+ {
+  "id": 348,
+  "jawabanpegawaiid": 70,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 349,
+  "jawabanpegawaiid": 70,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 350,
+  "jawabanpegawaiid": 70,
+  "questionid": 5,
+  "answer": "22,25"
+ },
+ {
+  "id": 351,
+  "jawabanpegawaiid": 71,
+  "questionid": 1,
+  "answer": "4"
+ },
+ {
+  "id": 352,
+  "jawabanpegawaiid": 71,
+  "questionid": 2,
+  "answer": "6,8"
+ },
+ {
+  "id": 353,
+  "jawabanpegawaiid": 71,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 354,
+  "jawabanpegawaiid": 71,
+  "questionid": 4,
+  "answer": "14,15"
+ },
+ {
+  "id": 355,
+  "jawabanpegawaiid": 71,
+  "questionid": 5,
+  "answer": "22,25"
+ },
+ {
+  "id": 356,
+  "jawabanpegawaiid": 72,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 357,
+  "jawabanpegawaiid": 72,
+  "questionid": 2,
+  "answer": "5,6,7"
+ },
+ {
+  "id": 358,
+  "jawabanpegawaiid": 72,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 359,
+  "jawabanpegawaiid": 72,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 360,
+  "jawabanpegawaiid": 72,
+  "questionid": 5,
+  "answer": "22"
+ },
+ {
+  "id": 361,
+  "jawabanpegawaiid": 73,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 362,
+  "jawabanpegawaiid": 73,
+  "questionid": 2,
+  "answer": "5,6,8"
+ },
+ {
+  "id": 363,
+  "jawabanpegawaiid": 73,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 364,
+  "jawabanpegawaiid": 73,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 365,
+  "jawabanpegawaiid": 73,
+  "questionid": 5,
+  "answer": "22,25"
+ },
+ {
+  "id": 366,
+  "jawabanpegawaiid": 74,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 367,
+  "jawabanpegawaiid": 74,
+  "questionid": 2,
+  "answer": "5,6,7"
+ },
+ {
+  "id": 368,
+  "jawabanpegawaiid": 74,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 369,
+  "jawabanpegawaiid": 74,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 370,
+  "jawabanpegawaiid": 74,
+  "questionid": 5,
+  "answer": "22"
+ },
+ {
+  "id": 371,
+  "jawabanpegawaiid": 75,
+  "questionid": 1,
+  "answer": "4"
+ },
+ {
+  "id": 372,
+  "jawabanpegawaiid": 75,
+  "questionid": 2,
+  "answer": "6,8"
+ },
+ {
+  "id": 373,
+  "jawabanpegawaiid": 75,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 374,
+  "jawabanpegawaiid": 75,
+  "questionid": 4,
+  "answer": "14,15"
+ },
+ {
+  "id": 375,
+  "jawabanpegawaiid": 75,
+  "questionid": 5,
+  "answer": "22,25"
+ },
+ {
+  "id": 376,
+  "jawabanpegawaiid": 76,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 377,
+  "jawabanpegawaiid": 76,
+  "questionid": 2,
+  "answer": "5,6,8"
+ },
+ {
+  "id": 378,
+  "jawabanpegawaiid": 76,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 379,
+  "jawabanpegawaiid": 76,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 380,
+  "jawabanpegawaiid": 76,
+  "questionid": 5,
+  "answer": "22,25"
+ },
+ {
+  "id": 381,
+  "jawabanpegawaiid": 77,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 382,
+  "jawabanpegawaiid": 77,
+  "questionid": 2,
+  "answer": "5,6,7"
+ },
+ {
+  "id": 383,
+  "jawabanpegawaiid": 77,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 384,
+  "jawabanpegawaiid": 77,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 385,
+  "jawabanpegawaiid": 77,
+  "questionid": 5,
+  "answer": "22"
+ },
+ {
+  "id": 386,
+  "jawabanpegawaiid": 78,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 387,
+  "jawabanpegawaiid": 78,
+  "questionid": 2,
+  "answer": "5,6,8"
+ },
+ {
+  "id": 388,
+  "jawabanpegawaiid": 78,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 389,
+  "jawabanpegawaiid": 78,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 390,
+  "jawabanpegawaiid": 78,
+  "questionid": 5,
+  "answer": "22,25"
+ },
+ {
+  "id": 391,
+  "jawabanpegawaiid": 79,
+  "questionid": 1,
+  "answer": "4"
+ },
+ {
+  "id": 392,
+  "jawabanpegawaiid": 79,
+  "questionid": 2,
+  "answer": "6,8"
+ },
+ {
+  "id": 393,
+  "jawabanpegawaiid": 79,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 394,
+  "jawabanpegawaiid": 79,
+  "questionid": 4,
+  "answer": "14,15"
+ },
+ {
+  "id": 395,
+  "jawabanpegawaiid": 79,
+  "questionid": 5,
+  "answer": "22,25"
+ },
+ {
+  "id": 396,
+  "jawabanpegawaiid": 80,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 397,
+  "jawabanpegawaiid": 80,
+  "questionid": 2,
+  "answer": "5,6,8"
+ },
+ {
+  "id": 398,
+  "jawabanpegawaiid": 80,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 399,
+  "jawabanpegawaiid": 80,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 400,
+  "jawabanpegawaiid": 80,
+  "questionid": 5,
+  "answer": "22,25"
+ },
+ {
+  "id": 401,
+  "jawabanpegawaiid": 81,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 402,
+  "jawabanpegawaiid": 81,
+  "questionid": 2,
+  "answer": "5,6,8"
+ },
+ {
+  "id": 403,
+  "jawabanpegawaiid": 81,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 404,
+  "jawabanpegawaiid": 81,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 405,
+  "jawabanpegawaiid": 81,
+  "questionid": 5,
+  "answer": "22,25"
+ },
+ {
+  "id": 406,
+  "jawabanpegawaiid": 82,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 407,
+  "jawabanpegawaiid": 82,
+  "questionid": 2,
+  "answer": "5,6,8"
+ },
+ {
+  "id": 408,
+  "jawabanpegawaiid": 82,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 409,
+  "jawabanpegawaiid": 82,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 410,
+  "jawabanpegawaiid": 82,
+  "questionid": 5,
+  "answer": "22,25"
+ },
+ {
+  "id": 411,
+  "jawabanpegawaiid": 83,
+  "questionid": 1,
+  "answer": "4"
+ },
+ {
+  "id": 412,
+  "jawabanpegawaiid": 83,
+  "questionid": 2,
+  "answer": "6,8"
+ },
+ {
+  "id": 413,
+  "jawabanpegawaiid": 83,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 414,
+  "jawabanpegawaiid": 83,
+  "questionid": 4,
+  "answer": "14,15"
+ },
+ {
+  "id": 415,
+  "jawabanpegawaiid": 83,
+  "questionid": 5,
+  "answer": "22,25"
+ },
+ {
+  "id": 416,
+  "jawabanpegawaiid": 84,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 417,
+  "jawabanpegawaiid": 84,
+  "questionid": 2,
+  "answer": "5,6,7"
+ },
+ {
+  "id": 418,
+  "jawabanpegawaiid": 84,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 419,
+  "jawabanpegawaiid": 84,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 420,
+  "jawabanpegawaiid": 84,
+  "questionid": 5,
+  "answer": "22"
+ },
+ {
+  "id": 421,
+  "jawabanpegawaiid": 85,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 422,
+  "jawabanpegawaiid": 85,
+  "questionid": 2,
+  "answer": "5,6,8"
+ },
+ {
+  "id": 423,
+  "jawabanpegawaiid": 85,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 424,
+  "jawabanpegawaiid": 85,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 425,
+  "jawabanpegawaiid": 85,
+  "questionid": 5,
+  "answer": "22,25"
+ },
+ {
+  "id": 426,
+  "jawabanpegawaiid": 86,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 427,
+  "jawabanpegawaiid": 86,
+  "questionid": 2,
+  "answer": "5,6,7"
+ },
+ {
+  "id": 428,
+  "jawabanpegawaiid": 86,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 429,
+  "jawabanpegawaiid": 86,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 430,
+  "jawabanpegawaiid": 86,
+  "questionid": 5,
+  "answer": "22"
+ },
+ {
+  "id": 431,
+  "jawabanpegawaiid": 87,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 432,
+  "jawabanpegawaiid": 87,
+  "questionid": 2,
+  "answer": "5,6,8"
+ },
+ {
+  "id": 433,
+  "jawabanpegawaiid": 87,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 434,
+  "jawabanpegawaiid": 87,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 435,
+  "jawabanpegawaiid": 87,
+  "questionid": 5,
+  "answer": "22,25"
+ },
+ {
+  "id": 436,
+  "jawabanpegawaiid": 88,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 437,
+  "jawabanpegawaiid": 88,
+  "questionid": 2,
+  "answer": "5,6,8"
+ },
+ {
+  "id": 438,
+  "jawabanpegawaiid": 88,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 439,
+  "jawabanpegawaiid": 88,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 440,
+  "jawabanpegawaiid": 88,
+  "questionid": 5,
+  "answer": "22,25"
+ },
+ {
+  "id": 441,
+  "jawabanpegawaiid": 89,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 442,
+  "jawabanpegawaiid": 89,
+  "questionid": 2,
+  "answer": "5,6,8"
+ },
+ {
+  "id": 443,
+  "jawabanpegawaiid": 89,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 444,
+  "jawabanpegawaiid": 89,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 445,
+  "jawabanpegawaiid": 89,
+  "questionid": 5,
+  "answer": "22,25"
+ },
+ {
+  "id": 446,
+  "jawabanpegawaiid": 90,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 447,
+  "jawabanpegawaiid": 90,
+  "questionid": 2,
+  "answer": "5,6,8"
+ },
+ {
+  "id": 448,
+  "jawabanpegawaiid": 90,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 449,
+  "jawabanpegawaiid": 90,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 450,
+  "jawabanpegawaiid": 90,
+  "questionid": 5,
+  "answer": "22,25"
+ },
+ {
+  "id": 451,
+  "jawabanpegawaiid": 91,
+  "questionid": 1,
+  "answer": "4"
+ },
+ {
+  "id": 452,
+  "jawabanpegawaiid": 91,
+  "questionid": 2,
+  "answer": "6,8"
+ },
+ {
+  "id": 453,
+  "jawabanpegawaiid": 91,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 454,
+  "jawabanpegawaiid": 91,
+  "questionid": 4,
+  "answer": "14,15"
+ },
+ {
+  "id": 455,
+  "jawabanpegawaiid": 91,
+  "questionid": 5,
+  "answer": "22,25"
+ },
+ {
+  "id": 456,
+  "jawabanpegawaiid": 92,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 457,
+  "jawabanpegawaiid": 92,
+  "questionid": 2,
+  "answer": "5,6,8"
+ },
+ {
+  "id": 458,
+  "jawabanpegawaiid": 92,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 459,
+  "jawabanpegawaiid": 92,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 460,
+  "jawabanpegawaiid": 92,
+  "questionid": 5,
+  "answer": "22,25"
+ },
+ {
+  "id": 461,
+  "jawabanpegawaiid": 93,
+  "questionid": 1,
+  "answer": "4"
+ },
+ {
+  "id": 462,
+  "jawabanpegawaiid": 93,
+  "questionid": 2,
+  "answer": "6,8"
+ },
+ {
+  "id": 463,
+  "jawabanpegawaiid": 93,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 464,
+  "jawabanpegawaiid": 93,
+  "questionid": 4,
+  "answer": "14,15"
+ },
+ {
+  "id": 465,
+  "jawabanpegawaiid": 93,
+  "questionid": 5,
+  "answer": "22,25"
+ },
+ {
+  "id": 466,
+  "jawabanpegawaiid": 94,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 467,
+  "jawabanpegawaiid": 94,
+  "questionid": 2,
+  "answer": "5,6,8"
+ },
+ {
+  "id": 468,
+  "jawabanpegawaiid": 94,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 469,
+  "jawabanpegawaiid": 94,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 470,
+  "jawabanpegawaiid": 94,
+  "questionid": 5,
+  "answer": "22,25"
+ },
+ {
+  "id": 471,
+  "jawabanpegawaiid": 95,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 472,
+  "jawabanpegawaiid": 95,
+  "questionid": 2,
+  "answer": "5,6,8"
+ },
+ {
+  "id": 473,
+  "jawabanpegawaiid": 95,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 474,
+  "jawabanpegawaiid": 95,
+  "questionid": 4,
+  "answer": "13,16"
+ },
+ {
+  "id": 475,
+  "jawabanpegawaiid": 95,
+  "questionid": 5,
+  "answer": "22,25"
+ },
+ {
+  "id": 476,
+  "jawabanpegawaiid": 96,
+  "questionid": 1,
+  "answer": "3"
+ },
+ {
+  "id": 477,
+  "jawabanpegawaiid": 96,
+  "questionid": 2,
+  "answer": "5,6,8"
+ },
+ {
+  "id": 478,
+  "jawabanpegawaiid": 96,
+  "questionid": 3,
+  "answer": "18,20,21"
+ },
+ {
+  "id": 479,
+  "jawabanpegawaiid": 96,
+  "questionid": 4,
+  "answer": "13,16"
+ }
+]

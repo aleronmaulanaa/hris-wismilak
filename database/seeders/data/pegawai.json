@@ -1,0 +1,866 @@
+[
+ {
+  "id": 1,
+  "name": "Agus",
+  "gender": "P",
+  "jabatanid": 1001,
+  "address": "Jl mana saja 1",
+  "keahlian": "1,3,5",
+  "active": 1
+ },
+ {
+  "id": 2,
+  "name": "Bambang",
+  "gender": "P",
+  "jabatanid": 1021,
+  "address": "Jl mana saja 2",
+  "keahlian": "2,1,5",
+  "active": 1
+ },
+ {
+  "id": 3,
+  "name": "Bayu",
+  "gender": "P",
+  "jabatanid": 1010,
+  "address": "Jl mana saja 3",
+  "keahlian": "1,4,5",
+  "active": 1
+ },
+ {
+  "id": 4,
+  "name": "Budi",
+  "gender": "P",
+  "jabatanid": 1019,
+  "address": "Jl mana saja 4",
+  "keahlian": "3,1",
+  "active": 1
+ },
+ {
+  "id": 5,
+  "name": "Basuki",
+  "gender": "P",
+  "jabatanid": 1014,
+  "address": "Jl mana saja 5",
+  "keahlian": "1,4",
+  "active": 1
+ },
+ {
+  "id": 6,
+  "name": "Dani",
+  "gender": "P",
+  "jabatanid": 1003,
+  "address": "Jl mana saja 6",
+  "keahlian": "1,4",
+  "active": 1
+ },
+ {
+  "id": 7,
+  "name": "Dedi",
+  "gender": "P",
+  "jabatanid": 1018,
+  "address": "Jl mana saja 7",
+  "keahlian": "1,3",
+  "active": 1
+ },
+ {
+  "id": 8,
+  "name": "Eko",
+  "gender": "P",
+  "jabatanid": 1008,
+  "address": "Jl mana saja 8",
+  "keahlian": "2,5,5",
+  "active": 1
+ },
+ {
+  "id": 9,
+  "name": "Faisal",
+  "gender": "P",
+  "jabatanid": 1004,
+  "address": "Jl mana saja 9",
+  "keahlian": "2,3",
+  "active": 1
+ },
+ {
+  "id": 10,
+  "name": "Guntur",
+  "gender": "P",
+  "jabatanid": 1008,
+  "address": "Jl mana saja 10",
+  "keahlian": "2,3",
+  "active": 1
+ },
+ {
+  "id": 11,
+  "name": "Heri",
+  "gender": "P",
+  "jabatanid": 1009,
+  "address": "Jl mana saja 11",
+  "keahlian": "2,3,5",
+  "active": 1
+ },
+ {
+  "id": 12,
+  "name": "Hendra",
+  "gender": "P",
+  "jabatanid": 1020,
+  "address": "Jl mana saja 12",
+  "keahlian": "5,3",
+  "active": 1
+ },
+ {
+  "id": 13,
+  "name": "Irfan",
+  "gender": "P",
+  "jabatanid": 1011,
+  "address": "Jl mana saja 13",
+  "keahlian": "2,3",
+  "active": 1
+ },
+ {
+  "id": 14,
+  "name": "Ivan",
+  "gender": "P",
+  "jabatanid": 1012,
+  "address": "Jl mana saja 14",
+  "keahlian": "4,2",
+  "active": 1
+ },
+ {
+  "id": 15,
+  "name": "Joko",
+  "gender": "P",
+  "jabatanid": 1015,
+  "address": "Jl mana saja 15",
+  "keahlian": "2,3",
+  "active": 1
+ },
+ {
+  "id": 16,
+  "name": "Joni",
+  "gender": "P",
+  "jabatanid": 1005,
+  "address": "Jl mana saja 16",
+  "keahlian": "5,3,5",
+  "active": 1
+ },
+ {
+  "id": 17,
+  "name": "Kemal",
+  "gender": "P",
+  "jabatanid": 1013,
+  "address": "Jl mana saja 17",
+  "keahlian": "2,4",
+  "active": 1
+ },
+ {
+  "id": 18,
+  "name": "Kevin",
+  "gender": "P",
+  "jabatanid": 1013,
+  "address": "Jl mana saja 18",
+  "keahlian": "3,1,5",
+  "active": 1
+ },
+ {
+  "id": 19,
+  "name": "Lukman",
+  "gender": "P",
+  "jabatanid": 1009,
+  "address": "Jl mana saja 19",
+  "keahlian": "2,4,5",
+  "active": 1
+ },
+ {
+  "id": 20,
+  "name": "Mochammad",
+  "gender": "P",
+  "jabatanid": 1017,
+  "address": "Jl mana saja 20",
+  "keahlian": "5,2,5",
+  "active": 1
+ },
+ {
+  "id": 21,
+  "name": "Panji",
+  "gender": "P",
+  "jabatanid": 1004,
+  "address": "Jl mana saja 21",
+  "keahlian": "2,4,5",
+  "active": 1
+ },
+ {
+  "id": 22,
+  "name": "Putra",
+  "gender": "P",
+  "jabatanid": 1009,
+  "address": "Jl mana saja 22",
+  "keahlian": "4,2,5",
+  "active": 1
+ },
+ {
+  "id": 23,
+  "name": "Rafi",
+  "gender": "P",
+  "jabatanid": 1013,
+  "address": "Jl mana saja 23",
+  "keahlian": "2,3,5",
+  "active": 1
+ },
+ {
+  "id": 24,
+  "name": "Rahmat",
+  "gender": "P",
+  "jabatanid": 1013,
+  "address": "Jl mana saja 24",
+  "keahlian": "5,3,5",
+  "active": 1
+ },
+ {
+  "id": 25,
+  "name": "Rian",
+  "gender": "P",
+  "jabatanid": 1016,
+  "address": "Jl mana saja 25",
+  "keahlian": "1,4",
+  "active": 1
+ },
+ {
+  "id": 26,
+  "name": "Rizal",
+  "gender": "P",
+  "jabatanid": 1016,
+  "address": "Jl mana saja 26",
+  "keahlian": "3,3",
+  "active": 1
+ },
+ {
+  "id": 27,
+  "name": "Rio",
+  "gender": "P",
+  "jabatanid": 1013,
+  "address": "Jl mana saja 27",
+  "keahlian": "2,4",
+  "active": 1
+ },
+ {
+  "id": 28,
+  "name": "Sandi",
+  "gender": "P",
+  "jabatanid": 1004,
+  "address": "Jl mana saja 28",
+  "keahlian": "5,2",
+  "active": 1
+ },
+ {
+  "id": 29,
+  "name": "Toni",
+  "gender": "P",
+  "jabatanid": 1006,
+  "address": "Jl mana saja 29",
+  "keahlian": "2,4",
+  "active": 1
+ },
+ {
+  "id": 30,
+  "name": "Surya",
+  "gender": "P",
+  "jabatanid": 1009,
+  "address": "Jl mana saja 30",
+  "keahlian": "1,5",
+  "active": 1
+ },
+ {
+  "id": 31,
+  "name": "Wahyu",
+  "gender": "P",
+  "jabatanid": 1004,
+  "address": "Jl mana saja 31",
+  "keahlian": "2,4",
+  "active": 1
+ },
+ {
+  "id": 32,
+  "name": "Wawan",
+  "gender": "P",
+  "jabatanid": 1016,
+  "address": "Jl mana saja 32",
+  "keahlian": "3,1,5",
+  "active": 1
+ },
+ {
+  "id": 33,
+  "name": "Yoga",
+  "gender": "P",
+  "jabatanid": 1009,
+  "address": "Jl mana saja 33",
+  "keahlian": "1,3,5",
+  "active": 1
+ },
+ {
+  "id": 34,
+  "name": "Yudha",
+  "gender": "P",
+  "jabatanid": 1006,
+  "address": "Jl mana saja 34",
+  "keahlian": "1,3,5",
+  "active": 1
+ },
+ {
+  "id": 35,
+  "name": "Zidane",
+  "gender": "P",
+  "jabatanid": 1016,
+  "address": "Jl mana saja 35",
+  "keahlian": "1,3,5",
+  "active": 1
+ },
+ {
+  "id": 36,
+  "name": "Aditya",
+  "gender": "P",
+  "jabatanid": 1006,
+  "address": "Jl mana saja 36",
+  "keahlian": "1,3,5",
+  "active": 1
+ },
+ {
+  "id": 37,
+  "name": "Ardi",
+  "gender": "P",
+  "jabatanid": 1004,
+  "address": "Jl mana saja 37",
+  "keahlian": "1,3,5",
+  "active": 1
+ },
+ {
+  "id": 38,
+  "name": "Doni",
+  "gender": "P",
+  "jabatanid": 1004,
+  "address": "Jl mana saja 38",
+  "keahlian": "2,4,5",
+  "active": 1
+ },
+ {
+  "id": 39,
+  "name": "Fahri",
+  "gender": "P",
+  "jabatanid": 1006,
+  "address": "Jl mana saja 39",
+  "keahlian": "2,3",
+  "active": 1
+ },
+ {
+  "id": 40,
+  "name": "Gilang",
+  "gender": "P",
+  "jabatanid": 1009,
+  "address": "Jl mana saja 40",
+  "keahlian": "1,3",
+  "active": 1
+ },
+ {
+  "id": 41,
+  "name": "Hadi",
+  "gender": "P",
+  "jabatanid": 1009,
+  "address": "Jl mana saja 41",
+  "keahlian": "1,4",
+  "active": 1
+ },
+ {
+  "id": 42,
+  "name": "Iqbal",
+  "gender": "P",
+  "jabatanid": 1006,
+  "address": "Jl mana saja 42",
+  "keahlian": "1,3",
+  "active": 1
+ },
+ {
+  "id": 43,
+  "name": "Joni",
+  "gender": "P",
+  "jabatanid": 1016,
+  "address": "Jl mana saja 43",
+  "keahlian": "2,3",
+  "active": 1
+ },
+ {
+  "id": 44,
+  "name": "Kevin",
+  "gender": "P",
+  "jabatanid": 1004,
+  "address": "Jl mana saja 44",
+  "keahlian": "2,3",
+  "active": 1
+ },
+ {
+  "id": 45,
+  "name": "Luthfi",
+  "gender": "P",
+  "jabatanid": 1006,
+  "address": "Jl mana saja 45",
+  "keahlian": "1,4",
+  "active": 1
+ },
+ {
+  "id": 46,
+  "name": "Maulana",
+  "gender": "P",
+  "jabatanid": 1006,
+  "address": "Jl mana saja 46",
+  "keahlian": "2,3",
+  "active": 1
+ },
+ {
+  "id": 47,
+  "name": "Prasetyo",
+  "gender": "P",
+  "jabatanid": 1016,
+  "address": "Jl mana saja 47",
+  "keahlian": "1,4",
+  "active": 1
+ },
+ {
+  "id": 48,
+  "name": "Ayu",
+  "gender": "W",
+  "jabatanid": 1007,
+  "address": "Jl mana saja 48",
+  "keahlian": "2,4,5",
+  "active": 1
+ },
+ {
+  "id": 49,
+  "name": "Bunga",
+  "gender": "W",
+  "jabatanid": 1008,
+  "address": "Jl mana saja 49",
+  "keahlian": "5,2,5",
+  "active": 1
+ },
+ {
+  "id": 50,
+  "name": "Citra",
+  "gender": "W",
+  "jabatanid": 1009,
+  "address": "Jl mana saja 50",
+  "keahlian": "5,1,5",
+  "active": 1
+ },
+ {
+  "id": 51,
+  "name": "Dewi",
+  "gender": "W",
+  "jabatanid": 1017,
+  "address": "Jl mana saja 51",
+  "keahlian": "2,1",
+  "active": 1
+ },
+ {
+  "id": 52,
+  "name": "Dinda",
+  "gender": "W",
+  "jabatanid": 1015,
+  "address": "Jl mana saja 52",
+  "keahlian": "2,3",
+  "active": 1
+ },
+ {
+  "id": 53,
+  "name": "Fitri",
+  "gender": "W",
+  "jabatanid": 1012,
+  "address": "Jl mana saja 53",
+  "keahlian": "4,4",
+  "active": 1
+ },
+ {
+  "id": 54,
+  "name": "Gina",
+  "gender": "W",
+  "jabatanid": 1015,
+  "address": "Jl mana saja 54",
+  "keahlian": "3,1",
+  "active": 1
+ },
+ {
+  "id": 55,
+  "name": "Hana",
+  "gender": "W",
+  "jabatanid": 1009,
+  "address": "Jl mana saja 55",
+  "keahlian": "1,4,5",
+  "active": 1
+ },
+ {
+  "id": 56,
+  "name": "Indah",
+  "gender": "W",
+  "jabatanid": 1013,
+  "address": "Jl mana saja 56",
+  "keahlian": "2,1",
+  "active": 1
+ },
+ {
+  "id": 57,
+  "name": "Irma",
+  "gender": "W",
+  "jabatanid": 1016,
+  "address": "Jl mana saja 57",
+  "keahlian": "1,2",
+  "active": 1
+ },
+ {
+  "id": 58,
+  "name": "Intan",
+  "gender": "W",
+  "jabatanid": 1013,
+  "address": "Jl mana saja 58",
+  "keahlian": "2,5,5",
+  "active": 1
+ },
+ {
+  "id": 59,
+  "name": "Julia",
+  "gender": "W",
+  "jabatanid": 1013,
+  "address": "Jl mana saja 59",
+  "keahlian": "4,2",
+  "active": 1
+ },
+ {
+  "id": 60,
+  "name": "Kartika",
+  "gender": "W",
+  "jabatanid": 1016,
+  "address": "Jl mana saja 60",
+  "keahlian": "3,1",
+  "active": 1
+ },
+ {
+  "id": 61,
+  "name": "Laras",
+  "gender": "W",
+  "jabatanid": 1009,
+  "address": "Jl mana saja 61",
+  "keahlian": "1,3",
+  "active": 1
+ },
+ {
+  "id": 62,
+  "name": "Melati",
+  "gender": "W",
+  "jabatanid": 1016,
+  "address": "Jl mana saja 62",
+  "keahlian": "2,4",
+  "active": 1
+ },
+ {
+  "id": 63,
+  "name": "Nabila",
+  "gender": "W",
+  "jabatanid": 1017,
+  "address": "Jl mana saja 63",
+  "keahlian": "3,2,5",
+  "active": 1
+ },
+ {
+  "id": 64,
+  "name": "Nadia",
+  "gender": "W",
+  "jabatanid": 1002,
+  "address": "Jl mana saja 64",
+  "keahlian": "4,1",
+  "active": 1
+ },
+ {
+  "id": 65,
+  "name": "Nia",
+  "gender": "W",
+  "jabatanid": 1009,
+  "address": "Jl mana saja 65",
+  "keahlian": "2,4,5",
+  "active": 1
+ },
+ {
+  "id": 66,
+  "name": "Permata",
+  "gender": "W",
+  "jabatanid": 1003,
+  "address": "Jl mana saja 66",
+  "keahlian": "1,4,5",
+  "active": 1
+ },
+ {
+  "id": 67,
+  "name": "Putri",
+  "gender": "W",
+  "jabatanid": 1016,
+  "address": "Jl mana saja 67",
+  "keahlian": "2,5,5",
+  "active": 1
+ },
+ {
+  "id": 68,
+  "name": "Ratna",
+  "gender": "W",
+  "jabatanid": 1006,
+  "address": "Jl mana saja 68",
+  "keahlian": "1,2,5",
+  "active": 1
+ },
+ {
+  "id": 69,
+  "name": "Santi",
+  "gender": "W",
+  "jabatanid": 1006,
+  "address": "Jl mana saja 69",
+  "keahlian": "3,3,5",
+  "active": 1
+ },
+ {
+  "id": 70,
+  "name": "Sari",
+  "gender": "W",
+  "jabatanid": 1013,
+  "address": "Jl mana saja 70",
+  "keahlian": "1,2,5",
+  "active": 1
+ },
+ {
+  "id": 71,
+  "name": "Sinta",
+  "gender": "W",
+  "jabatanid": 1009,
+  "address": "Jl mana saja 71",
+  "keahlian": "2,2,5",
+  "active": 1
+ },
+ {
+  "id": 72,
+  "name": "Tania",
+  "gender": "W",
+  "jabatanid": 1016,
+  "address": "Jl mana saja 72",
+  "keahlian": "3,5",
+  "active": 1
+ },
+ {
+  "id": 73,
+  "name": "Tiara",
+  "gender": "W",
+  "jabatanid": 1009,
+  "address": "Jl mana saja 73",
+  "keahlian": "4,2",
+  "active": 1
+ },
+ {
+  "id": 74,
+  "name": "Vivi",
+  "gender": "W",
+  "jabatanid": 1016,
+  "address": "Jl mana saja 74",
+  "keahlian": "5,1",
+  "active": 1
+ },
+ {
+  "id": 75,
+  "name": "Wina",
+  "gender": "W",
+  "jabatanid": 1013,
+  "address": "Jl mana saja 75",
+  "keahlian": "5,3",
+  "active": 1
+ },
+ {
+  "id": 76,
+  "name": "Yanti",
+  "gender": "W",
+  "jabatanid": 1009,
+  "address": "Jl mana saja 76",
+  "keahlian": "2,3",
+  "active": 1
+ },
+ {
+  "id": 77,
+  "name": "Zahra",
+  "gender": "W",
+  "jabatanid": 1016,
+  "address": "Jl mana saja 77",
+  "keahlian": "3,5,5",
+  "active": 1
+ },
+ {
+  "id": 78,
+  "name": "Adelia",
+  "gender": "W",
+  "jabatanid": 1006,
+  "address": "Jl mana saja 78",
+  "keahlian": "5,2,5",
+  "active": 1
+ },
+ {
+  "id": 79,
+  "name": "Aurel",
+  "gender": "W",
+  "jabatanid": 1006,
+  "address": "Jl mana saja 79",
+  "keahlian": "2,2",
+  "active": 1
+ },
+ {
+  "id": 80,
+  "name": "Bella",
+  "gender": "W",
+  "jabatanid": 1016,
+  "address": "Jl mana saja 80",
+  "keahlian": "3,4",
+  "active": 1
+ },
+ {
+  "id": 81,
+  "name": "Cinta",
+  "gender": "W",
+  "jabatanid": 1006,
+  "address": "Jl mana saja 81",
+  "keahlian": "3,4",
+  "active": 1
+ },
+ {
+  "id": 82,
+  "name": "Diana",
+  "gender": "W",
+  "jabatanid": 1013,
+  "address": "Jl mana saja 82",
+  "keahlian": "2,5",
+  "active": 1
+ },
+ {
+  "id": 83,
+  "name": "Erika",
+  "gender": "W",
+  "jabatanid": 1006,
+  "address": "Jl mana saja 83",
+  "keahlian": "2,5",
+  "active": 1
+ },
+ {
+  "id": 84,
+  "name": "Fani",
+  "gender": "W",
+  "jabatanid": 1006,
+  "address": "Jl mana saja 84",
+  "keahlian": "3,2,5",
+  "active": 1
+ },
+ {
+  "id": 85,
+  "name": "Gaby",
+  "gender": "W",
+  "jabatanid": 1004,
+  "address": "Jl mana saja 85",
+  "keahlian": "4,5,5",
+  "active": 1
+ },
+ {
+  "id": 86,
+  "name": "Happy",
+  "gender": "W",
+  "jabatanid": 1009,
+  "address": "Jl mana saja 86",
+  "keahlian": "4,4",
+  "active": 1
+ },
+ {
+  "id": 87,
+  "name": "Jessica",
+  "gender": "W",
+  "jabatanid": 1016,
+  "address": "Jl mana saja 87",
+  "keahlian": "3,3",
+  "active": 1
+ },
+ {
+  "id": 88,
+  "name": "Karina",
+  "gender": "W",
+  "jabatanid": 1006,
+  "address": "Jl mana saja 88",
+  "keahlian": "4,4",
+  "active": 1
+ },
+ {
+  "id": 89,
+  "name": "Lestari",
+  "gender": "W",
+  "jabatanid": 1004,
+  "address": "Jl mana saja 89",
+  "keahlian": "1,5,5",
+  "active": 1
+ },
+ {
+  "id": 90,
+  "name": "Mega",
+  "gender": "W",
+  "jabatanid": 1009,
+  "address": "Jl mana saja 90",
+  "keahlian": "4,3,5",
+  "active": 1
+ },
+ {
+  "id": 91,
+  "name": "Olivia",
+  "gender": "W",
+  "jabatanid": 1013,
+  "address": "Jl mana saja 91",
+  "keahlian": "1,3,5",
+  "active": 1
+ },
+ {
+  "id": 92,
+  "name": "Renata",
+  "gender": "W",
+  "jabatanid": 1009,
+  "address": "Jl mana saja 92",
+  "keahlian": "2,1",
+  "active": 1
+ },
+ {
+  "id": 93,
+  "name": "Salma",
+  "gender": "W",
+  "jabatanid": 1009,
+  "address": "Jl mana saja 93",
+  "keahlian": "1,5",
+  "active": 1
+ },
+ {
+  "id": 94,
+  "name": "Vina",
+  "gender": "W",
+  "jabatanid": 1016,
+  "address": "Jl mana saja 94",
+  "keahlian": "1,3",
+  "active": 1
+ },
+ {
+  "id": 95,
+  "name": "Yuli",
+  "gender": "W",
+  "jabatanid": 1006,
+  "address": "Jl mana saja 95",
+  "keahlian": "5,4",
+  "active": 1
+ },
+ {
+  "id": 96,
+  "name": "Zaskia",
+  "gender": "W",
+  "jabatanid": 1009,
+  "address": "Jl mana saja 96",
+  "keahlian": "3,2",
+  "active": 1
+ }
+]

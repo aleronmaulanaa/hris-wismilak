@@ -1,0 +1,37 @@
+[
+ {
+  "id": 1,
+  "name": "HR",
+  "active": 1
+ },
+ {
+  "id": 2,
+  "name": "IT",
+  "active": 1
+ },
+ {
+  "id": 3,
+  "name": "FACTORY",
+  "active": 1
+ },
+ {
+  "id": 4,
+  "name": "AUDIT",
+  "active": 1
+ },
+ {
+  "id": 5,
+  "name": "SALES",
+  "active": 1
+ },
+ {
+  "id": 6,
+  "name": "SUPPORT",
+  "active": 1
+ },
+ {
+  "id": 7,
+  "name": "PRODUCTION",
+  "active": 1
+ }
+]

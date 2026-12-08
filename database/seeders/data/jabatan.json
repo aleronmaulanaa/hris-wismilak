@@ -1,0 +1,149 @@
+[
+ {
+  "id": 1001,
+  "iskepaladepartement": 1,
+  "departemenid": 6,
+  "name": "Manager SUPPORT",
+  "active": 1
+ },
+ {
+  "id": 1002,
+  "iskepaladepartement": 1,
+  "departemenid": 1,
+  "name": "Manager HR",
+  "active": 1
+ },
+ {
+  "id": 1003,
+  "iskepaladepartement": 0,
+  "departemenid": 1,
+  "name": "Supervisor HR",
+  "active": 1
+ },
+ {
+  "id": 1004,
+  "iskepaladepartement": 0,
+  "departemenid": 1,
+  "name": "Staff HR",
+  "active": 1
+ },
+ {
+  "id": 1005,
+  "iskepaladepartement": 1,
+  "departemenid": 2,
+  "name": "Manager IT",
+  "active": 1
+ },
+ {
+  "id": 1006,
+  "iskepaladepartement": 0,
+  "departemenid": 2,
+  "name": "Staff IT",
+  "active": 1
+ },
+ {
+  "id": 1007,
+  "iskepaladepartement": 1,
+  "departemenid": 4,
+  "name": "Manager AUDIT",
+  "active": 1
+ },
+ {
+  "id": 1008,
+  "iskepaladepartement": 0,
+  "departemenid": 4,
+  "name": "Supervisor AUDIT",
+  "active": 1
+ },
+ {
+  "id": 1009,
+  "iskepaladepartement": 0,
+  "departemenid": 4,
+  "name": "Staff AUDIT",
+  "active": 1
+ },
+ {
+  "id": 1010,
+  "iskepaladepartement": 1,
+  "departemenid": 7,
+  "name": "Manager PRODUCTION",
+  "active": 1
+ },
+ {
+  "id": 1011,
+  "iskepaladepartement": 1,
+  "departemenid": 3,
+  "name": "Manager FACTORY",
+  "active": 1
+ },
+ {
+  "id": 1012,
+  "iskepaladepartement": 0,
+  "departemenid": 3,
+  "name": "Supervisor FACTORY",
+  "active": 1
+ },
+ {
+  "id": 1013,
+  "iskepaladepartement": 0,
+  "departemenid": 3,
+  "name": "Staff FACTORY",
+  "active": 1
+ },
+ {
+  "id": 1014,
+  "iskepaladepartement": 1,
+  "departemenid": 5,
+  "name": "Manager SALES",
+  "active": 1
+ },
+ {
+  "id": 1015,
+  "iskepaladepartement": 0,
+  "departemenid": 5,
+  "name": "Supervisor SALES",
+  "active": 1
+ },
+ {
+  "id": 1016,
+  "iskepaladepartement": 0,
+  "departemenid": 5,
+  "name": "Staff SALES",
+  "active": 1
+ },
+ {
+  "id": 1017,
+  "iskepaladepartement": 0,
+  "departemenid": 2,
+  "name": "Supervisor IT",
+  "active": 1
+ },
+ {
+  "id": 1018,
+  "iskepaladepartement": 0,
+  "departemenid": 7,
+  "name": "Supervisor PRODUCTION",
+  "active": 1
+ },
+ {
+  "id": 1019,
+  "iskepaladepartement": 0,
+  "departemenid": 6,
+  "name": "Staff SUPPORT",
+  "active": 1
+ },
+ {
+  "id": 1020,
+  "iskepaladepartement": 0,
+  "departemenid": 7,
+  "name": "Staff PRODUCTION",
+  "active": 1
+ },
+ {
+  "id": 1021,
+  "iskepaladepartement": 0,
+  "departemenid": 6,
+  "name": "Supervisor SUPPORT",
+  "active": 1
+ }
+]
