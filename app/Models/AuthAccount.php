@@ -54,7 +54,8 @@ class AuthAccount extends Authenticatable
 
     /**
      * Manager = pegawai yang jabatannya kepala departemen (iskepaladepartement = 1).
-     * loadMissing() memuat relasi sekali saja, jadi aman dipanggil berulang dari view.
+     * Dipanggil dari NavigationComposer, middleware EnsureManager, dan QuizAnalyticsService;
+     * loadMissing() memuat relasi sekali saja, jadi pemanggilan berulang tidak menambah query.
      */
     public function isManager(): bool
     {

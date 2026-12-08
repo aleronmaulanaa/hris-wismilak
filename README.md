@@ -1,58 +1,97 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# HRIS Mini - Technical Test System Development Intern PT Wismilak Inti Makmur Tbk
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+Aplikasi web internal untuk mengelola data induk pegawai, memantau komposisi pegawai, menampilkan struktur organisasi sesuai hierarki Manager, dan menyajikan analitik hasil kuis serta keahlian pegawai.
 
-## About Laravel
+**Stack:** Laravel 13 · PHP 8.3+ · MySQL · Bootstrap 5 · jQuery · DataTables · Chart.js · OrgChart - semua library disimpan lokal (Zero CDN).
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## Fitur
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+| Fitur | Ringkasan | Akses |
+|---|---|---|
+| Daftar & CRUD Pegawai | Tambah, ubah, hapus (soft delete `active = 0`), cari & filter departemen/gender - semua via AJAX + validasi server-side (HTTP 422) | Lihat: publik · Ubah: login |
+| Grafik Statistik | Pie Chart per gender, Bar Chart per departemen (departemen tanpa pegawai tetap tampil 0), data via AJAX | Publik |
+| Struktur Organisasi | Org Chart hierarki departemen Manager yang login, dengan warna per level jabatan dan zoom | Manager saja (403 untuk lainnya) |
+| Dashboard Analitik (bonus) | 5 metrik kuis & keahlian, hanya menghitung bawahan | Login |
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
-
-## Learning Laravel
-
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
-
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
-
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
-
-## Agentic Development
-
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
+## Instalasi
 
 ```bash
-composer require laravel/boost --dev
-
-php artisan boost:install
+git clone <url-repo> hris-wismilak && cd hris-wismilak
+composer install
+cp .env.example .env        # sesuaikan DB_USERNAME & DB_PASSWORD
+php artisan key:generate
+# buat database MySQL `hris_wismilak`, lalu isi DB_* di .env
+php artisan migrate --seed
+php artisan db:seed --class=DemoUserSeeder   # akun uji non-Manager
+php artisan serve                            # buka http://127.0.0.1:8000
 ```
 
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
+Library frontend sudah tersedia di `public/assets/vendor`, jadi `npm install` tidak diperlukan untuk menjalankan aplikasi. Untuk memperbarui library: `npm install && npm run copy-vendor`.
 
-## Contributing
+Session, cache, dan queue memakai driver `file`/`sync`, sehingga database hanya berisi 9 tabel soal (+ tabel `migrations`).
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+## Akun uji (password semua: `123456`)
 
-## Code of Conduct
+| Username | Pegawai | Jabatan | Keterangan |
+|---|---|---|---|
+| Nadia | Nadia (id 64) | Manager HR | Data soal |
+| Joni | Joni (id 16) | Manager IT | Data soal |
+| Ayu | Ayu (id 48) | Manager AUDIT | Data soal |
+| Agus · Bayu · Basuki · Irfan | - | Manager SUPPORT · PRODUCTION · SALES · FACTORY | Data soal |
+| Dani | Dani (id 6) | Supervisor HR | **Tambahan** dari `DemoUserSeeder` untuk menguji penolakan 403 |
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+## Asumsi
 
-## Security Vulnerabilities
+Hal-hal berikut tidak diatur eksplisit di dokumen soal, sehingga saya tetapkan sebagai berikut:
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+1. **Hierarki Org Chart** (dikonfirmasi tim rekrutmen). Pegawai dengan jabatan `iskepaladepartement = 1` adalah kepala departemennya; seluruh pegawai aktif lain di departemen yang sama (alur pegawai → jabatan → departemen) adalah bawahannya.
+2. **Level jabatan.** Hanya untuk urutan dan warna node: Manager = `iskepaladepartement = 1`; Supervisor = nama jabatan diawali "Supervisor"; sisanya Staff.
+3. **Cakupan Dashboard.** Manager: hanya bawahan (pegawai aktif di departemennya, tanpa dirinya). Non-Manager: hanya data dirinya.
+4. **Hak akses halaman Pegawai.** Daftar dan grafik statistik dapat dilihat tanpa login; tambah, ubah, dan hapus wajib login.
+5. **Akun uji non-Manager.** Seluruh akun `auth` di soal adalah Manager, sehingga ditambahkan akun `Dani` di seeder terpisah.
+6. **Nilai kuis.** Nilai = jumlah soal benar ÷ jumlah soal aktif × 100. Soal yang tidak dijawab dihitung salah; pegawai tanpa jawaban kuis tidak ikut dirata-rata.
+7. **Login.** Berhasil hanya jika akun dan pegawainya sama-sama aktif.
 
-## License
+### Temuan pada data soal
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+- Detail_Jawaban_Pegawai tertulis 480 baris tetapi berisi 479; jawaban soal 5 milik pegawai Bunga (id 49) tidak ada dan dihitung salah.
+- Kolom keahlian berisi ID duplikat (mis. `2,5,5`); rekap keahlian menghitung pegawai unik.
+
+## Struktur proyek
+
+```
+app/Http/Controllers   Controller tipis per halaman (Pegawai, Statistik, Auth, OrgChart, Dashboard)
+app/Http/Middleware    EnsureManager (role guard Org Chart, BR-04)
+app/Http/Requests      PegawaiRequest (validasi BR-03), PegawaiFilterRequest, LoginRequest
+app/Models             9 model sesuai tabel soal (tabel `auth` → AuthAccount)
+app/Services           HierarchyService (bawahan & tree), QuizAnalyticsService (metrik dashboard)
+app/View/Composers     NavigationComposer (data navbar, agar tidak ada query di Blade)
+app/helpers.php        asset_v() untuk asset versioning (?v=<filemtime>)
+database/seeders/data  Dataset soal (JSON)
+resources/views        Blade per halaman + components/ (modal, kartu KPI, kartu grafik)
+public/assets          vendor/ (library lokal), css/, js/ per halaman
+tests/Feature          Uji CRUD, validasi, akses, statistik, org chart, dan angka dashboard
+tests/Unit             Uji normalisasi & pencocokan jawaban kuis (BR-06)
+```
+
+## Pengujian
+
+```bash
+php artisan test
+```
+
+Test memakai SQLite in-memory (lihat `phpunit.xml`), jadi tidak menyentuh database MySQL lokal.
+
+Angka dashboard diverifikasi terhadap perhitungan terpisah untuk ketujuh Manager; contoh untuk Manager HR (Nadia): 11 bawahan, 5 bernilai sempurna, rata-rata 76,36.
+
+## Penggunaan AI
+
+Saya menggunakan Claude (Anthropic) sebagai asisten: Claude chat untuk berdiskusi dan mereview hasil, serta Claude Code untuk menulis kode per tahap berdasarkan spesifikasi yang saya susun.
+
+- **Analisis soal:** AI membantu mencari solusi atas kejanggalan pada data contoh soal (detail jawaban 479 baris, bukan 480; keahlian berisi ID ganda; tidak ada kolom atasan). Hal yang belum jelas saya konfirmasi langsung ke tim rekrutmen, misalnya aturan hierarki per departemen.
+- **Dataset:** data yang diolah adalah data dummy dari dokumen soal, bukan data pegawai riil. AI membantu mengubahnya menjadi file seed, lalu jumlah baris dan sampelnya saya cek ulang.
+- **Keputusan desain tetap di tangan saya:** asumsi pada bagian Asumsi, pemilihan versi library (orgchart 5 agar konsisten dengan jQuery), dan perbaikan arsitektur saat review (pengecekan Manager dipindah dari Blade ke View Composer agar tidak ada query di View).
+- **Review dan pengujian:** setiap tahap saya uji manual sebelum commit. Dari situ saya menemukan bug penomoran tabel saat melompat halaman, lalu menelusuri akar masalahnya dan memperbaikinya. Angka dashboard saya cocokkan dengan perhitungan pembanding yang terpisah.
+- **Kerahasiaan data:** untuk data perusahaan yang sebenarnya, misalnya data pegawai, saya hanya akan memasukkannya ke layanan AI jika diizinkan dan sesuai kebijakan perusahaan.
+
+Alasan saya memakai AI: mempercepat pekerjaan yang repetitif dan rawan salah ketik, sehingga waktu saya bisa difokuskan pada keputusan, pemahaman alur kode, dan pengujian. Seluruh kode tetap menjadi tanggung jawab saya dan siap saya jelaskan pada sesi demo.

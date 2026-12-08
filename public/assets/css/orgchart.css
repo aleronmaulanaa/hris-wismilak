@@ -5,7 +5,7 @@
     --org-level-3: #198754;
 }
 
-/* Area diagram dibatasi tingginya; diagram bisa digeser (pan) dan di-zoom di dalamnya. */
+/* Area diagram dibatasi tingginya; diagram digulir (scroll) dan di-zoom di dalamnya. */
 #orgchart-container {
     position: relative;
     height: 640px;
